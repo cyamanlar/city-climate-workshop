@@ -1,0 +1,74 @@
+/* © 2026 cyamanlar, MIT */
+/* Oyunların ortak stilleri / Shared game styles */
+.game button{font:700 1.0625rem/1.2 var(--font);min-height:46px;border-radius:10px;border:0;padding:10px 18px;background:var(--blue);color:#fff;cursor:pointer}
+.game button.alt{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.game button.red{background:var(--red)}
+.game button:disabled{background:var(--soft);color:var(--mut);cursor:not-allowed}
+.game .card{background:var(--card);border-radius:14px;padding:16px 18px}
+.game h2{font-size:1.45rem;margin:0 0 6px;line-height:1.2}
+.game p{margin:0 0 10px}
+.game .cite{font-size:.9rem;color:var(--mut)}
+.game .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.good{color:var(--okt);font-weight:800}.bad{color:var(--redt);font-weight:800}
+.scene{border-radius:16px;overflow:hidden;position:relative}
+.game [tabindex="-1"]:focus{outline:none}
+
+/* Oyun 1 */
+.street{background:#BFDDF3;padding:14px 12px 0;display:flex;flex-direction:column}
+.doors{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;order:-1}
+.game .door{background:none;padding:0;color:#10233F;display:flex;flex-direction:column;border-radius:12px;min-width:0;justify-content:flex-end}
+.door svg{width:100%;display:block}
+.door span{background:#fff;border-radius:8px;padding:7px 4px;font-size:.94rem;line-height:1.15;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;margin-top:-2px}
+.door:hover span{background:#10233F;color:#fff}
+.door .leaf{transition:transform .35s;transform-box:fill-box;transform-origin:left}
+.door.open .leaf{transform:scaleX(.15)}.door.no{animation:sh .35s}
+.door.open span{background:#1C6B45;color:#fff}.door.no span{background:#B71C2E;color:#fff}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.road{background:#8FA5BF;margin:14px -12px 0;padding:14px 16px;display:flex;gap:14px;align-items:center;min-height:176px;border-top:12px solid #E4ECF5}
+#who{width:84px;flex:none;transition:transform .75s ease-in-out,opacity .3s}#who svg{display:block;overflow:visible}
+#who.walk .legs{animation:st .22s infinite alternate}@keyframes st{from{transform:skewX(9deg)}to{transform:skewX(-9deg)}}
+.bub{background:#fff;color:#10233F;border-radius:14px;padding:14px 16px;font-size:1.25rem;line-height:1.35;font-weight:700;flex:1;max-width:620px;position:relative}
+.bub:before{content:"";position:absolute;left:-12px;top:42px;border:7px solid transparent;border-right-color:#fff}
+.bub small{display:block;font-weight:400;font-size:.94rem;color:#44566F}
+.stat{display:flex;gap:18px;font-weight:800;margin:0 0 10px;flex-wrap:wrap}.stat b{color:var(--redt);font-size:1.35rem}
+#fb{margin-top:12px;min-height:128px}
+
+/* Oyun 2 */
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:10px 0 12px;font-weight:800}
+.pulse{flex:1;min-width:190px;height:28px;border-radius:14px;background:#10233F;overflow:hidden;position:relative}
+.pulse i{display:block;height:100%;background:#B71C2E;transition:width .4s}
+.pulse span{position:absolute;inset:0;display:grid;place-items:center;font-size:.9rem;color:#fff}
+.map{aspect-ratio:800/400;background:#CFE3C2;width:100%}.map>svg{position:absolute;inset:0;width:100%;height:100%}
+.game .pin{position:absolute;width:56px;height:56px;min-height:0;padding:0;border-radius:50%;transform:translate(-50%,-50%);background:conic-gradient(#B71C2E var(--t,100%),#fff 0);display:grid;place-items:center}
+.pin b{width:42px;height:42px;border-radius:50%;background:#fff;color:#B71C2E;display:grid;place-items:center;font-size:24px;font-weight:800}
+.pin.sel{outline:4px solid #10233F;outline-offset:2px}.pin.sel b{background:#10233F;color:#fff}
+.car{position:absolute;width:74px;transform:translate(-50%,-50%);transition:left .9s ease-in-out,top .9s ease-in-out,opacity .3s;pointer-events:none}.car svg{display:block}
+.teams{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.game .team{background:var(--card);color:var(--ink);padding:10px 8px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:inset 0 -5px 0 var(--c);border-radius:12px;font-size:1rem;text-align:center}
+.team svg{width:86px}.game .team:hover{background:var(--soft)}
+#call{margin-top:12px;min-height:104px}#log{margin-top:12px;min-height:56px}
+.cardbig{font-size:1.35rem;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.orgs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.game .org{background:var(--soft);color:var(--ink);padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.org svg{height:84px}.game .org.y{background:#1C6B45;color:#fff}.game .org.x{background:#B71C2E;color:#fff}
+
+/* Oyun 3 */
+.sc{aspect-ratio:800/300;background:#BFDDF3}.sc svg{width:100%;height:100%;display:block}.off{opacity:0}.sc g{transition:opacity .8s}
+.hud3{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0}
+.hud3>div{background:var(--card);border-radius:12px;padding:10px 12px;font-size:.94rem;line-height:1.3}.hud3 b{display:block;font-size:1.5rem;font-weight:800}
+.meter{height:8px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}.meter i{display:block;height:100%;background:var(--blue);transition:width .4s}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:12px;margin:8px 0 20px}
+.pj{display:flex;flex-direction:column;gap:6px}.pj h3{margin:0;font-size:1.18rem;line-height:1.2}.pj p{margin:0;font-size:1rem;flex:1}.pj .c{font-weight:800}
+.pj .btns{display:grid;gap:8px;margin-top:6px}.game .pj button{font-size:1rem;text-align:left;padding:9px 14px}.pj button small{display:block;font-weight:400;font-size:.88rem}
+.pj.dn{box-shadow:inset 0 0 0 3px var(--ok)}
+.next{position:sticky;bottom:10px;display:flex;justify-content:flex-end;z-index:2;pointer-events:none}.next button{box-shadow:0 4px 14px #0006;pointer-events:auto}
+dialog{border:0;border-radius:16px;background:var(--card);color:var(--ink);max-width:560px;width:calc(100% - 32px);padding:22px;max-height:calc(100dvh - 32px);overflow:auto}
+.game .why4{display:grid;gap:8px}.game .why4 button{font-weight:600;font-size:1rem;line-height:1.3;text-align:left}.game dialog h3{font-size:1.1rem;margin:14px 0 4px}
+dialog::backdrop{background:#0009}
+
+@media(max-width:640px){
+ .doors{grid-template-columns:repeat(3,1fr)}.door svg{height:84px}.door span{min-height:66px}.bub{font-size:1.06rem}#who{width:62px}.road{padding:12px;min-height:150px}
+ .map{aspect-ratio:800/560}.teams{grid-template-columns:1fr 1fr}.game .team{flex-direction:row;text-align:left;font-size:.94rem}.team svg{width:54px;flex:none}
+ .org svg{height:62px}.game .org{font-size:.94rem}.car{width:54px}.orgs.txt{grid-template-columns:1fr}
+ .hud3{grid-template-columns:1fr 1fr}
+}
