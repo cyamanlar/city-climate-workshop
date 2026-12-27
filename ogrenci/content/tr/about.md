@@ -7,7 +7,7 @@ Kent ve İklim Atölyesi, belediyeciliği ve iklim çalışmalarını sıfırdan
 
 ## Bilmen gereken sınırlar
 
-- Metinler, sorular ve çeviriler yapay zekâ desteğiyle hazırlandı. Dersin dayandığı başlıca kanunlar (Anayasa, 5393, 5216, 5355, 5779, 2464, 1319, 2560 ve 7552) 26 Aralık 2026’da mevzuat.gov.tr metniyle karşılaştırıldı. Öteki kanunlar ve yönetmelikler için ikincil ya da tarihi belirsiz metinler de kullanıldı. İklim planı konusu için YİDEP Yönetmeliği, YİDEP Teknik Kılavuzu, birinci tamamlayıcı dokümanı ve Uyum planı 2026-2035’in ilgili bölümleri 27 Aralık 2026’da okundu. Azaltım planı, Ulusal Katkı Beyanı ve Uzun Dönemli İklim Stratejisi baştan sona okunmadı, yalnızca temel bilgileri kullanıldı. Bir hukukçu okumadı. Sınıfta kullanmadan önce bir uzmanın okuması önerilir.
+- Metinler, sorular ve çeviriler yapay zekâ desteğiyle hazırlandı. Dersin dayandığı başlıca kanunlar (Anayasa, 5393, 5216, 5355, 5779, 2464, 1319, 2560 ve 7552) 26 Aralık 2026’da mevzuat.gov.tr metniyle karşılaştırıldı. Öteki kanunlar ve yönetmelikler için ikincil ya da tarihi belirsiz metinler de kullanıldı. İklim planı konusu için YİDEP Yönetmeliği, YİDEP Teknik Kılavuzu, birinci tamamlayıcı dokümanı ve Uyum planı 2026-2035’in ilgili bölümleri 27 Aralık 2026’da okundu. Ulusal Katkı Beyanı’nın tamamı, Azaltım planı 2026-2035 ve Uzun Dönemli İklim Stratejisi’nin belediyeleri ilgilendiren bölümleri de aynı gün okundu. Bir hukukçu okumadı. Sınıfta kullanmadan önce bir uzmanın okuması önerilir.
 - Dersin öğrenmeyi artırdığını gösteren bir öğrenci verisi henüz yoktur.
 - Kanunlar değişir. Ödevinde kullanmadan önce maddeyi bağlantıdan kontrol et.
 - Oyunlardaki süre, puan ve tutarlar varsayımdır. Her oyunun altında yazılıdır.
@@ -42,4 +42,4 @@ Site ad, e-posta ya da konum istemez. Çerez, reklam ya da izleme kodu kullanmaz
 
 **© 2026 cyamanlar.** Bu sitedeki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahibi cyamanlar’dır. Kanun metinleri, alıntılanan kaynaklar ve Overpass yazı tipi bu hakkın dışındadır.
 
-Metin, soru ve görseller [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile, kod MIT lisansıyla paylaşılır. Bu adı, site adresini ve lisansı yazarak kullanabilir ve değiştirebilirsin. Değişiklik yaptıysan belirt. Önerilen atıf: cyamanlar (2026). Kent ve İklim Atölyesi, sürüm 1.2.0. https://cyamanlar.github.io/city-climate-workshop/ Overpass yazı tipi SIL Open Font License ile dağıtılır.
+Metin, soru ve görseller [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile, kod MIT lisansıyla paylaşılır. Bu adı, site adresini ve lisansı yazarak kullanabilir ve değiştirebilirsin. Değişiklik yaptıysan belirt. Önerilen atıf: cyamanlar (2026). Kent ve İklim Atölyesi, sürüm 1.2.2. https://cyamanlar.github.io/city-climate-workshop/ Overpass yazı tipi SIL Open Font License ile dağıtılır.

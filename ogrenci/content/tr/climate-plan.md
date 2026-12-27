@@ -4,7 +4,7 @@ lead: Her il bir iklim planı hazırlayacak. Bu konuda planın ulusal belgelere 
 time: Lise iki ders, her biri 80 dakika, üniversite 180 dakika
 o: Azaltım ile uyumu ayırır ve bir işi doğru ulusal belgeye bağlar.
 o: İlçelerin iklim riskini tehlike, maruziyet, duyarlılık ve uyum kapasitesiyle karşılaştırır.
-o: Bir azaltım hedefini “neye göre?” sorusuyla sınar ve hesaplar.
+o: Bir azaltım hedefini sınar ve hesaplar.
 o: Birden çok kurumun görev aldığı bir eylem kartı hazırlar ve karar yolunu açıklar.
 ---
 ## Önce tahmin et
@@ -27,10 +27,20 @@ Plan, Türkiye’de **Yerel İklim Değişikliği Eylem Planı (YİDEP)** adın�
 
 Yerel plan boşlukta durmaz. Türkiye’nin uluslararası sözü, uzun dönemli yolu ve iki ulusal eylem planı vardır. Belediye bu belgelere kendi masasından bakar ve “Bunun bizim ildeki karşılığı ne?” diye sorar.
 
+:::lise
+Tabloda üç satıra odaklan: İklim Kanunu, azaltım planı ve uyum planı. Ötekileri tanıman yeter.
+:::
+
 {{figure:belgeler}}
 
 :::note
 Ulusal planlar yenilenir. Azaltım ve uyum planlarının 2024-2030 sürümleri Aralık 2026’da 2026-2035 sürümleriyle güncellendi. Ödevinde hangi sürümü kullandığını yaz.
+:::
+
+:::uni
+{{figure:ulusalis}}
+
+Uzun Dönemli İklim Stratejisi de belediyenin işine sayı koyar. Hedef, bütün belediyelerde şebekedeki su kaybını 2033’e dek %25’e indirmektir. Belediye atığında geri kazanım hedefi 2035 için %60, 2053 için %70’tir (s.40, 41 ve 64).
 :::
 
 ## Bir masada bütün kurumlar
@@ -47,7 +57,7 @@ Bir sel düşün. Yağışı meteoroloji ölçer, dereyi su işleri ve belediye 
 
 {{figure:risk}}
 
-Hayali Akçadere ilinde dört ilçenin sıcak hava dalgası riskine bakalım.
+Hayali Akçadere ilinde dört ilçenin sıcak hava dalgası riskine bakalım. Yanıtı açmadan önce tahminini yaz.
 
 {{figure:ornek}}
 
@@ -59,7 +69,8 @@ Hayali Akçadere ilinde dört ilçenin sıcak hava dalgası riskine bakalım.
 3. Risk = 0,8 + (0,9 × 1,0) = 1,70. Öteki ilçeler: Ova 1,10, Merkez 0,60, Dağ 0,28.
 4. Yeniden 0-1’e çevir. Sahil 1,00, Ova (1,10 − 0,28) / 1,42 = 0,58.
 
-Tartış: Tehlike toplama işlemiyle girer, bu yüzden ağırlığı büyüktür. Uyum kapasitesini 0,2 artırmak mı, maruziyeti 0,2 azaltmak mı Sahil’in sırasını değiştirir? İkisini de dene.
+Q: Sahil’de önce uyum kapasitesini 0,2 artır, sonra ayrı olarak maruziyeti 0,2 azalt. Sahil ilk sıradan iner mi? İyileşme neden görünmeyebilir?
+A: Hayır, ikisinde de ilk sırada kalır. Uyum kapasitesi 0,4 olunca fark 0,4’e iner. Eski ölçekle risk 0,8 + (0,9 × 0,8) = 1,52 olur. Ölçeği yeniden kurarsan Sahil yine 1,0 alır ve risk 1,70’te kalır, yani iyileşme kaybolur. Maruziyet 0,7 olunca risk 0,8 + (0,7 × 1,0) = 1,50 olur. İki yılı karşılaştırırken aynı ölçeği kullan. Bu kural bizim önerimizdir, kılavuzda yazmaz.
 :::
 
 ## Hedef: neye göre?
@@ -68,11 +79,17 @@ Tartış: Tehlike toplama işlemiyle girer, bu yüzden ağırlığı büyüktür
 
 İyi bir hedef beş soruya yanıt verir: Ne? Ne kadar? Yapılabilir mi? Sorunla ilgili mi? Ne zamana kadar? Buna İngilizce kısaltmasıyla **SMART** hedef denir.
 
+:::uni
+**Aynı soruyu ülkeye sor.** NDC 3.0, 2035 salımını 1.109 milyon tonluk referans senaryo yerine en çok 643 milyon tonla sınırlar. Bu, tahmine göre %42 azaltımdır. 2024’te ormanların tuttuğu düşülünce net salım yaklaşık 517 milyon tondu (Azaltım planı, s.30). Yani üst sınır 2024’ün yaklaşık %24 üstündedir. Belge bunu büyüyen nüfus, ekonomi ve kalkınma ihtiyacıyla açıklar (NDC 3.0, s.19-20). Tartış: Bir haberde yalnızca %42’yi ya da yalnızca %24’ü yazmak okuru nasıl yanıltır?
+:::
+
 ## Eylem kartı
 
 {{figure:kart}}
 
+:::uni
 {{figure:oncelik}}
+:::
 
 ## Karar ve izleme
 
@@ -100,7 +117,7 @@ Q: İl, ulusal hedefle aynı oranı mı seçmek zorunda?
 A: Hayır. Teknik kılavuz oranı ve yaklaşımı ilin kendi koşullarına bırakır (s.46). Ama plan ulusal strateji ve eylem planlarını dikkate alır (7552 m.7).
 
 Q: Plan karara bağlandı. Belediye bütçesine kendiliğinden girer mi?
-A: Hayır. Kurumlar eylemleri kendi plan ve yatırımlarında dikkate alır (YİDEP Yönetmeliği m.12 ve 14). Belediyenin bütçesine ise belediye meclisi karar verir (5393 m.18).
+A: Hayır. Sorumlu kurum eylemi uygulamakla görevlidir (YİDEP Yönetmeliği m.12, 13 ve 14). Ama para kendiliğinden gelmez, kurumun eylemi kendi plan ve bütçesine koyması gerekir. Belediyenin bütçesine belediye meclisi karar verir (5393 m.18).
 
 Q: Her eve ücretsiz klima iyi bir uyum eylemi mi?
 A: Hastalar için gerekli olabilir. Herkese dağıtılırsa elektrik tüketimi artar ve cihazlar sokağa sıcak hava verir. Gölge, yalıtım ve serin merkez çoğu zaman daha iyi bir ilk adımdır.
@@ -112,7 +129,7 @@ A: Hastalar için gerekli olabilir. Herkese dağıtılırsa elektrik tüketimi a
 ## Yap ve paylaş
 
 :::lise
-**Sınıf iklim kurulu (50 dakika).** Vali, büyükşehir, ilçe belediyesi, su işleri, sağlık müdürlüğü, tarım müdürlüğü ve öğrenci derneği rollerini paylaşın. Okulunuzun çevresindeki bir sıcak ya da su sorunu için tek eylem kartı yazın. Her rol bir satırı doldursun. Sonra üçte iki kuralıyla oylayın.
+**Sınıf iklim kurulu (50 dakika).** Vali, büyükşehir, ilçe belediyesi, su işleri, sağlık müdürlüğü, tarım müdürlüğü ve öğrenci derneği rollerini paylaşın. Okulunuzun çevresindeki bir sıcak ya da su sorunu için tek eylem kartı yazın. Vali toplantıyı yönetsin ve oyları saysın. Öteki altı rol kartın birer satırını doldursun. Sonra oylayın: yedi üyenin üçte ikisi için en az 5 evet gerekir. Sınıf kalabalıksa yedişer kişilik gruplar kurun.
 :::
 
 :::uni
@@ -133,4 +150,4 @@ A: Hastalar için gerekli olabilir. Herkese dağıtılırsa elektrik tüketimi a
 - [Türkiye İkinci Ulusal Katkı Beyanı, NDC 3.0](https://iklim.gov.tr/db/turkce/icerikler/files/%C4%B0kinci%20Ulusal%20Katku%20Beyan%C4%B1%20%28NDC%203.0%29_TR.pdf), 2025
 - [Uzun Dönemli İklim Stratejisi](https://unfccc.int/sites/default/files/resource/Turkiye_Long_Term_Climate_Strategy.pdf), 2024, İngilizce metin
 
-Son üç belgenin tam metni bu ders için baştan sona okunmadı. Yalnızca temel bilgileri kullanıldı.
+NDC 3.0’ın tamamı okundu. Uyum planı, azaltım planı ve Uzun Dönemli İklim Stratejisi’nin belediyeleri ilgilendiren bölümleri okundu, bütün sayfaları değil.

@@ -100,4 +100,4 @@ Bu depodaki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahib
 
 Texts and pictures / metin ve görseller: [CC BY 4.0](LICENSE-CONTENT.md). Code / kod: [MIT](LICENSE). Overpass font / yazı tipi: [SIL OFL](ogrenci/static/fonts/OFL.txt).
 
-Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.2.0. https://cyamanlar.github.io/city-climate-workshop/
+Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.2.2. https://cyamanlar.github.io/city-climate-workshop/

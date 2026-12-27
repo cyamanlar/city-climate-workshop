@@ -41,7 +41,7 @@ Konular sırayla okunabilir ama her biri tek başına da işlenir. Yalnızca ikl
 | Süre | Ne yapılır? | Öğretmen ne yapar? |
 | --- | --- | --- |
 | 0-10 | Ön test, tek başına | Yanıtları söylemez, tahmin ister |
-| 10-40 | Konu metni ya da sunum birlikte okunur | Her şemada durup “Bu senin mahallende kim?” diye sorar |
+| 10-40 | Konu metni ya da sunum birlikte okunur. İklim planında 4. ve 11. slaydı atla | Her şemada durup “Bu senin mahallende kim?” diye sorar |
 | 40-70 | Oyun, ikişer kişi | Yanlış kararın nedenini yüksek sesle okutur |
 | 70-80 | Çıkış kartı: bir cümle öğrendim, bir sorum var | Sonraki derse iki soru seçer |
 
@@ -79,6 +79,21 @@ Ders 40 dakikaysa her dersi ikiye böl. Birinci ders 40. dakikada, ikinci ders g
 | Uygulanabilirlik | Adım yok | Adım var, sorumlu yok | Adım, süre ve sorumlu var | B planı ve paydaş etkisi var |
 
 Yeterli için her ölçütte en az 3 öner. Ağırlıkları kendi dersine göre değiştir.
+
+## Kısa anahtar: eylem kartı
+
+Kartın altı satırına 0, 1 ya da 2 puan ver. En çok 12 puan olur, 9 ve üstü yeterlidir.
+
+| Satır | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| Neden? | Yok | Tehlike yazılı | Tehlike, yer ve etkilenenler yazılı |
+| Ne yapılacak? | Yok | Genel bir niyet | Yeri belli, yapılabilir bir iş |
+| Kim, kiminle? | Yok | Yalnızca bir kurum | Sorumlu ve işi gerçekten olan bir ortak |
+| Ne zaman? | Yok | Yalnızca bitiş yılı | Başlangıç, adımlar ve bitiş |
+| Parası nereden? | Yok | “Belediye öder” | Kaynak ve yaklaşık tutar |
+| Nasıl izlenecek? | Yok | Yapılan iş sayılır | Ölçülebilir sonuç ve ölçecek kurum |
+
+İklim planı konusundaki gölgeli yol kartı doldurulmuş örnektir. Sınıfla birlikte puanlayın: para satırında tutar, izleme satırında ölçecek kurum eksiktir.
 
 ## Oyunları kullanırken
 

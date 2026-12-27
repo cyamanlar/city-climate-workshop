@@ -4,7 +4,7 @@ lead: Every province will prepare a climate plan. In this topic you learn how th
 time: High school two lessons of 80 minutes, university 180 minutes
 o: Tell apart mitigation and adaptation and link a piece of work to the right national document.
 o: Compare the climate risk of districts using hazard, exposure, sensitivity and adaptive capacity.
-o: Test a reduction target with the question “compared with what?” and calculate it.
+o: Test and calculate a reduction target.
 o: Write an action card shared by several institutions and explain how the plan is decided.
 ---
 ## Guess first
@@ -27,10 +27,20 @@ In Türkiye the plan is called the **local climate change action plan (Yerel İk
 
 A local plan does not stand alone. Türkiye has an international promise, a long-term path and two national action plans. A municipality looks at them from its own desk and asks: “What does this mean in our province?”
 
+:::lise
+Focus on three rows of the table: the Climate Law, the mitigation plan and the adaptation plan. For the others it is enough to know that they exist.
+:::
+
 {{figure:belgeler}}
 
 :::note
 National plans are renewed. The 2024-2030 versions of the mitigation and adaptation plans were updated in December 2026 for 2026-2035. In your homework, say which version you used.
+:::
+
+:::uni
+{{figure:ulusalis}}
+
+The Long-Term Climate Strategy also puts numbers on municipal work. The target is to cut water losses to 25% in all municipalities by 2033. For municipal waste, the recovery target is 60% in 2035 and 70% in 2053 (pp. 40, 41 and 64).
 :::
 
 ## All institutions at one table
@@ -47,7 +57,7 @@ Think of a flood. The weather service measures the rain. The water works and the
 
 {{figure:risk}}
 
-Look at the heatwave risk of four districts in the imaginary province of Akçadere.
+Look at the heatwave risk of four districts in the imaginary province of Akçadere. Write down your guess before you open the answer.
 
 {{figure:ornek}}
 
@@ -59,7 +69,8 @@ Look at the heatwave risk of four districts in the imaginary province of Akçade
 3. Risk = 0.8 + (0.9 × 1.0) = 1.70. The others: Plain 1.10, Centre 0.60, Mountain 0.28.
 4. Rescale to 0-1 again. Coast 1.00, Plain (1.10 − 0.28) / 1.42 = 0.58.
 
-Discuss: hazard enters by addition, so it has a large weight. Does raising adaptive capacity by 0.2 or lowering exposure by 0.2 change the rank of Coast? Try both.
+Q: In Coast, first raise adaptive capacity by 0.2. Then, separately, lower exposure by 0.2. Does Coast lose first place? Why might the improvement stay hidden?
+A: No, it stays first both times. With an adaptive capacity of 0.4 the difference falls to 0.4. On the old scale the risk is 0.8 + (0.9 × 0.8) = 1.52. If you rescale again, Coast gets 1.0 once more and the risk stays at 1.70, so the improvement disappears. With an exposure of 0.7 the risk is 0.8 + (0.7 × 1.0) = 1.50. Use the same scale when you compare two years. This rule is our suggestion and is not in the guide.
 :::
 
 ## Targets: compared with what?
@@ -68,11 +79,17 @@ Discuss: hazard enters by addition, so it has a large weight. Does raising adapt
 
 A good target answers five questions: What? How much? Can it be done? Does it fit the problem? By when? This is called a **SMART** target.
 
+:::uni
+**Ask the same question about the country.** NDC 3.0 limits emissions in 2035 to 643 million tonnes instead of a baseline of 1,109 million. That is 42% below the estimate. In 2024 net emissions, after subtracting what forests and land absorb, were about 517 million tonnes (Mitigation plan, p. 30). So the limit is about 24% above 2024. The document explains this with a growing population, a growing economy and development needs (NDC 3.0, pp. 19-20). Discuss: how can a news story mislead readers if it gives only the 42% or only the 24%?
+:::
+
 ## The action card
 
 {{figure:kart}}
 
+:::uni
 {{figure:oncelik}}
+:::
 
 ## Decision and monitoring
 
@@ -100,7 +117,7 @@ Q: Must a province choose the same rate as the national target?
 A: No. The technical guide leaves the rate and the approach to the conditions of the province (p. 46). But the plan takes the national strategies and action plans into account (Law 7552 Art. 7).
 
 Q: The plan has been decided. Does it enter the municipal budget by itself?
-A: No. Institutions take the actions into account in their own plans and investments (YİDEP Regulation, Arts. 12 and 14). The municipal council decides on the municipal budget (Law 5393 Art. 18).
+A: No. The responsible institution has the duty to carry out the action (YİDEP Regulation, Arts. 12, 13 and 14). But the money does not come by itself, so the institution must put the action into its own plan and budget. The municipal council decides on the municipal budget (Law 5393 Art. 18).
 
 Q: Is a free air conditioner for every home a good adaptation action?
 A: It can be necessary for people who are ill. If everyone gets one, electricity use rises and the machines blow hot air into the street. Shade, insulation and cool centres are often a better first step.
@@ -112,7 +129,7 @@ A: It can be necessary for people who are ill. If everyone gets one, electricity
 ## Make and share
 
 :::lise
-**Class climate board (50 minutes).** Share the roles of governor, metropolitan municipality, district municipality, water works, health directorate, farming directorate and student association. Write one action card for a heat or water problem near your school. Each role fills in one line. Then vote with the two-thirds rule.
+**Class climate board (50 minutes).** Share the roles of governor, metropolitan municipality, district municipality, water works, health directorate, farming directorate and student association. Write one action card for a heat or water problem near your school. The governor chairs the meeting and counts the votes. Each of the other six roles fills in one line of the card. Then vote: two thirds of seven members means at least 5 yes votes. In a large class, form groups of seven.
 :::
 
 :::uni
@@ -133,4 +150,4 @@ A: It can be necessary for people who are ill. If everyone gets one, electricity
 - [Second Nationally Determined Contribution of Türkiye, NDC 3.0](https://iklim.gov.tr/en/turkiye-submits-its-second-nationally-determined-contribution-to-the-united-nations-news-4640), 2025
 - [Long-Term Climate Strategy](https://unfccc.int/sites/default/files/resource/Turkiye_Long_Term_Climate_Strategy.pdf), 2024
 
-The last three documents were not read in full for this course. Only their basic facts are used.
+NDC 3.0 was read in full. For the adaptation plan, the mitigation plan and the Long-Term Climate Strategy, the parts on municipalities were read, not every page.

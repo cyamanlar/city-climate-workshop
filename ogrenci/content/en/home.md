@@ -5,6 +5,8 @@ lead: Local government and climate in Türkiye, for high school and university s
 
 {{cards}}
 
+We suggest this order. Each topic takes two lessons of 80 minutes in high school and 150-180 minutes at university.
+
 ## How to study
 
 1. Choose your level. High school fits two 80-minute lessons, university fits a longer workshop.

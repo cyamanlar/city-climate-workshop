@@ -41,7 +41,7 @@ The topics can be read in order, but each one also works alone. If you only teac
 | Time | What happens? | What does the teacher do? |
 | --- | --- | --- |
 | 0-10 | Pre-test, alone | Gives no answers, asks for guesses |
-| 10-40 | Read the topic or slides together | Stops at each diagram and asks “Who does this in your neighbourhood?” |
+| 10-40 | Read the topic or slides together. In the climate plan topic, skip slides 4 and 11 | Stops at each diagram and asks “Who does this in your neighbourhood?” |
 | 40-70 | Game, in pairs | Has students read the reason for each mistake aloud |
 | 70-80 | Exit card: one thing I learned, one question I have | Chooses two questions for the next lesson |
 
@@ -79,6 +79,21 @@ If a lesson is 40 minutes, split each lesson in two. Lesson one breaks at minute
 | Feasibility | No steps | Steps, nobody responsible | Steps, time and responsibility | Plan B and effect on stakeholders |
 
 We suggest at least 3 in every criterion for a pass. Change the weights to fit your course.
+
+## Short key: the action card
+
+Give each of the six lines 0, 1 or 2 points. The maximum is 12, and 9 or more is proficient.
+
+| Line | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| Why? | Missing | Names the hazard | Names the hazard, the place and who is affected |
+| What will be done? | Missing | A general wish | A doable job in a named place |
+| Who, and with whom? | Missing | One institution only | A lead and a partner with a real job |
+| When? | Missing | Only the final year | Start, steps and end |
+| Where does the money come from? | Missing | “The municipality pays” | A source and a rough amount |
+| How will it be monitored? | Missing | Counts the work done | A measurable result and who measures it |
+
+The shaded route card in the climate plan topic is a filled-in example. Score it with the class: the money line has no amount and the monitoring line does not say who measures.
 
 ## Using the games
 

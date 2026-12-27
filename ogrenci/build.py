@@ -15,7 +15,7 @@ OUT = SRC.parent / "docs"
 # The copyright holder is set here. Also change LICENSE, LICENSE-CONTENT.md, README and about.md.
 OWNER, YEAR, SITE = "cyamanlar", 2026, "https://cyamanlar.github.io/city-climate-workshop/"
 COPY = f"© {YEAR} {OWNER}"
-VERSION, CHECKED = "1.2.0", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
+VERSION, CHECKED = "1.2.2", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
 LANGS = ("tr", "en")
 # Konular ve dosya adları. Yeni konu eklemek için buraya bir satır yaz, sonra aynı adla kaynakları ekle.
 # Topics and file names. To add a topic, add a line here and then add sources with the same name.

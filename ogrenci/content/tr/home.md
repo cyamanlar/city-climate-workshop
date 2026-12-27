@@ -5,6 +5,8 @@ lead: Lise ve üniversite öğrencileri için belediyecilik ve iklim. Oku, izle,
 
 {{cards}}
 
+Konuları bu sırayla işlemeni öneririz. Her konu lisede 80 dakikalık iki ders, üniversitede 150-180 dakika sürer.
+
 ## Nasıl çalışırsın?
 
 1. Düzeyini seç. Lise düzeyi 80 dakikalık iki ders, üniversite düzeyi daha uzun bir atölye içindir.
