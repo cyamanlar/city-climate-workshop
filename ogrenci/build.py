@@ -15,7 +15,8 @@ OUT = SRC.parent / "docs"
 # The copyright holder is set here. Also change LICENSE, LICENSE-CONTENT.md, README and about.md.
 OWNER, YEAR, SITE = "cyamanlar", 2026, "https://cyamanlar.github.io/city-climate-workshop/"
 COPY = f"© {YEAR} {OWNER}"
-VERSION, CHECKED = "1.2.2", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
+VERSION, CHECKED = "1.3.0", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
+MARKLINE = f'{COPY} · <a href="https://github.com/{OWNER}/city-climate-workshop">github.com/{OWNER}/city-climate-workshop</a> · CC BY 4.0 (metin / text), MIT (kod / code) · city-climate-workshop v{VERSION}'
 LANGS = ("tr", "en")
 # Konular ve dosya adları. Yeni konu eklemek için buraya bir satır yaz, sonra aynı adla kaynakları ekle.
 # Topics and file names. To add a topic, add a line here and then add sources with the same name.
@@ -25,17 +26,17 @@ TERMS = runpy.run_path(str(SRC / "content/glossary.py"))["TERMS"]
 SVG_LABELS = {"Kent silueti, ortada bayraklı bir belediye binası ve önünde yol": "City skyline with a town hall and flag in the middle and a road in front"}
 
 UI = {
- "tr": dict(brand="Kent ve İklim Atölyesi", skip="İçeriğe geç", home="Ana sayfa", glossary="Sözlük", teachers="Öğretmenler", about="Hakkında", langlabel="Sayfa dili", menu="Ana menü",
+ "tr": dict(brand="Kent ve İklim Atölyesi", skip="İçeriğe geç", home="Ana sayfa", glossary="Sözlük", teachers="Öğretmenler", about="Hakkında", accessibility="Erişilebilirlik", statement="Erişilebilirlik beyanı", langlabel="Sayfa dili", menu="Ana menü",
    topic="Konu", level="Düzeyini seç", all="Hepsi", lise="Lise", uni="Üniversite", goals="Bu konunun sonunda", toc="Bu sayfada", read="Konuyu oku", slides="Sunum", game="Oyun", prev="Önceki", next="Sonraki",
    notes="Anlatım notları", showall="Tümünü göster", answer="Yanıtı göster", nojs="Test için tarayıcında JavaScript açık olmalı.", play="Oyunu aç", back="Konuya dön",
    foot="Kent ve İklim Atölyesi, eğitim amaçlı hazırlanmış bağımsız ve ücretsiz bir kaynaktır. Hiçbir kurumun resmi yayını değildir, hiçbir kurumla resmi bağı yoktur. İçerik yapay zekâ desteğiyle hazırlandı. Başlıca kanunlar {d} tarihinde kontrol edildi, bir hukukçu okumadı. Hukuki görüş yerine geçmez.",
-   priv="Bu site ad, e-posta ya da konum istemez ve veri göndermez. Test yanıtların yalnızca bu cihazda durur.", wipe="Bu cihazdaki kayıtlarımı sil", lic="Bu sitedeki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahibi: {o}. Metin ve görseller CC BY 4.0, kod MIT lisansıyla paylaşılır. Kullanırken bu adı ve site adresini yaz.", ver="Sürüm",
+   priv="Bu site ad, e-posta ya da konum istemez ve veri göndermez. Test yanıtların ve görünüm ayarların yalnızca bu cihazda durur.", wipe="Bu cihazdaki kayıtlarımı sil", lic="Bu sitedeki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahibi: {o}. Metin ve görseller CC BY 4.0, kod MIT lisansıyla paylaşılır. Kullanırken bu adı ve site adresini yaz.", ver="Sürüm",
    search="Terim ara", terms="terim", slidenav="Slayt denetimleri"),
- "en": dict(brand="City and Climate Workshop", skip="Skip to content", home="Home", glossary="Glossary", teachers="Teachers", about="About", langlabel="Page language", menu="Main menu",
+ "en": dict(brand="City and Climate Workshop", skip="Skip to content", home="Home", glossary="Glossary", teachers="Teachers", about="About", accessibility="Accessibility", statement="Accessibility statement", langlabel="Page language", menu="Main menu",
    topic="Topic", level="Choose your level", all="All", lise="High school", uni="University", goals="By the end of this topic you", toc="On this page", read="Read the topic", slides="Slides", game="Game", prev="Previous", next="Next",
    notes="Speaker notes", showall="Show all", answer="Show answer", nojs="The test needs JavaScript in your browser.", play="Open the game", back="Back to the topic",
    foot="City and Climate Workshop is an independent and free resource made for education. It is not an official publication of any institution and has no official link to one. The content was prepared with the help of AI. The main laws were checked on {d}. No lawyer has read the course. This is not legal advice. English texts are teaching summaries, not official translations.",
-   priv="This site asks for no name, email or location and sends no data. Your test answers stay on this device only.", wipe="Delete my records on this device", lic="Copyright holder of the original texts, questions, slides, pictures and games on this site: {o}. Texts and pictures are shared under CC BY 4.0, code under MIT. When you use them, give this name and the site address.", ver="Version",
+   priv="This site asks for no name, email or location and sends no data. Your test answers and display settings stay on this device only.", wipe="Delete my records on this device", lic="Copyright holder of the original texts, questions, slides, pictures and games on this site: {o}. Texts and pictures are shared under CC BY 4.0, code under MIT. When you use them, give this name and the site address.", ver="Version",
    search="Search for a term", terms="terms", slidenav="Slide controls"),
 }
 
@@ -69,6 +70,13 @@ def pick(text, lang):
     return out
 
 
+def a11y(label, up="../", extra=""):
+    """Erişilebilirlik düğmesi: sayfadaki ilk öge. / The accessibility button: first item on every page."""
+    return f'''<div id="a11y" role="region" aria-label="{re.sub("<[^>]+>", "", label)}"{extra} hidden><div class="wrap"><button type="button" aria-expanded="false" aria-controls="a11y-panel">{label}</button><div id="a11y-panel" hidden></div></div></div>
+<script src="{up}assets/a11y.js"></script>
+'''
+
+
 def page(lang, name, title, desc, body, current="", scripts="", css=""):
     u, o = UI[lang], "en" if lang == "tr" else "tr"
     cur = lambda n: ' aria-current="page"' if n == current else ""
@@ -91,12 +99,12 @@ def page(lang, name, title, desc, body, current="", scripts="", css=""):
 <script>try{{var l=JSON.parse(localStorage.getItem('ba-level'));if(l)document.documentElement.dataset.level=l}}catch(e){{}}</script>
 </head>
 <body>
-<a class="skip" href="#main">{u["skip"]}</a>
+{a11y(u['accessibility'])}<a class="skip" href="#main">{u["skip"]}</a>
 <header class="top"><div class="wrap"><a class="brand" href="index.html">{u["brand"]}</a><nav aria-label="{u["menu"]}">{nav}</nav><div class="seg lang" role="group" aria-label="{u["langlabel"]}">{langs}</div></div></header>
 <main id="main"><div class="wrap">
 {body}
 </div></main>
-<footer><div class="wrap"><p>{u["foot"].format(d=CHECKED[lang])}</p><p>{u["priv"]} <button id="wipe" type="button">{u["wipe"]}</button></p><p class="cr"><strong>{COPY}.</strong> {u["lic"].format(o=OWNER)} <a href="about.html">{u["about"]}</a>. {u["ver"]} {VERSION}.</p></div></footer>
+<footer><div class="wrap"><p>{u["foot"].format(d=CHECKED[lang])}</p><p>{u["priv"]} <button id="wipe" type="button">{u["wipe"]}</button></p><p class="cr"><strong>{COPY}.</strong> {u["lic"].format(o=OWNER)} <a href="about.html">{u["about"]}</a>. <a href="accessibility.html">{u["statement"]}</a>.</p><p class="cr">{MARKLINE}</p></div></footer>
 <script src="../assets/site.js"></script>{scripts}
 </body>
 </html>
@@ -348,14 +356,15 @@ def chooser():
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body><main><div class="wrap">
+<body>
+{a11y('Erişilebilirlik <span lang="en">/ Accessibility</span>', "", " data-both")}<main><div class="wrap">
 <div class="hero"><div><h1>Kent ve İklim Atölyesi <span lang="en" style="display:block;font-size:.5em;margin-top:8px">City and Climate Workshop</span></h1>
 <p class="lead">Öğrenciler için belediyecilik ve iklim. <span lang="en">Local government and climate for students.</span></p>
 <h2 style="font-size:1.1rem;margin:0 0 10px">Dilini seç <span lang="en">/ Choose your language</span></h2>
 <div class="row"><a class="btn" href="tr/index.html" lang="tr" hreflang="tr">Türkçe</a><a class="btn" href="en/index.html" lang="en" hreflang="en">English</a></div></div>{SKY}</div>
 <p class="mut">Kent ve İklim Atölyesi, eğitim amaçlı hazırlanmış bağımsız ve ücretsiz bir kaynaktır. Hiçbir kurumun resmi yayını değildir, hiçbir kurumla resmi bağı yoktur. <span lang="en">City and Climate Workshop is an independent and free resource made for education. It is not an official publication of any institution and has no official link to one.</span></p>
 </div></main>
-<footer><div class="wrap"><p class="cr"><strong>{COPY}.</strong> {UI["tr"]["lic"].format(o=OWNER)}</p><p class="cr" lang="en">{UI["en"]["lic"].format(o=OWNER)}</p></div></footer>
+<footer><div class="wrap"><p class="cr"><strong>{COPY}.</strong> {UI["tr"]["lic"].format(o=OWNER)}</p><p class="cr" lang="en">{UI["en"]["lic"].format(o=OWNER)}</p><p><a href="tr/accessibility.html" hreflang="tr">Erişilebilirlik beyanı</a> · <a href="en/accessibility.html" lang="en" hreflang="en">Accessibility statement</a></p><p class="cr">{MARKLINE}</p></div></footer>
 </body>
 </html>
 """, encoding="utf-8")
@@ -375,7 +384,7 @@ def main():
     for f, c, o in (("wm", "#10233F", ".055"), ("wm-dark", "#EAF1FA", ".06")):
         (OUT / f"assets/{f}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260"><text x="210" y="140" text-anchor="middle" transform="rotate(-24 210 130)" font-family="sans-serif" font-weight="700" font-size="30" fill="{c}" fill-opacity="{o}">{COPY}</text></svg>\n', encoding="utf-8")
     for l in LANGS:
-        index(l), glossary(l), simple(l, "teachers"), simple(l, "about")
+        index(l), glossary(l), simple(l, "teachers"), simple(l, "about"), simple(l, "accessibility")
         for n in SLUG:
             chapter(n, l), slides(n, l), game(n, l)
     chooser()

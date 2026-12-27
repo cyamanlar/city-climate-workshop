@@ -36,10 +36,10 @@ Paydaş analizi için: Mitchell, R. K., Agle, B. R. ve Wood, D. J. (1997). [Towa
 
 ## Gizlilik
 
-Site ad, e-posta ya da konum istemez. Çerez, reklam ya da izleme kodu kullanmaz. Test yanıtların ve düzey seçimin yalnızca tarayıcında durur. Sayfanın altındaki düğmeyle silebilirsin. Ortak bilgisayarda işin bitince sil.
+Site ad, e-posta ya da konum istemez. Çerez, reklam ya da izleme kodu kullanmaz. Test yanıtların, düzey seçimin ve erişilebilirlik ayarların yalnızca tarayıcında durur. Sayfanın altındaki düğmeyle silebilirsin. Ortak bilgisayarda işin bitince sil.
 
 ## Telif hakkı ve lisans
 
 **© 2026 cyamanlar.** Bu sitedeki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahibi cyamanlar’dır. Kanun metinleri, alıntılanan kaynaklar ve Overpass yazı tipi bu hakkın dışındadır.
 
-Metin, soru ve görseller [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile, kod MIT lisansıyla paylaşılır. Bu adı, site adresini ve lisansı yazarak kullanabilir ve değiştirebilirsin. Değişiklik yaptıysan belirt. Önerilen atıf: cyamanlar (2026). Kent ve İklim Atölyesi, sürüm 1.2.2. https://cyamanlar.github.io/city-climate-workshop/ Overpass yazı tipi SIL Open Font License ile dağıtılır.
+Metin, soru ve görseller [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile, kod MIT lisansıyla paylaşılır. Bu adı, site adresini ve lisansı yazarak kullanabilir ve değiştirebilirsin. Değişiklik yaptıysan belirt. Önerilen atıf: cyamanlar (2026). Kent ve İklim Atölyesi, sürüm 1.3.0. https://cyamanlar.github.io/city-climate-workshop/ Overpass yazı tipi SIL Open Font License ile dağıtılır.

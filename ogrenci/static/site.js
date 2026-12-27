@@ -26,7 +26,7 @@ function level(v) { v ? H.dataset.level = v : delete H.dataset.level; store.set(
 qa('[data-lv]').forEach(b => b.onclick = () => level(b.dataset.lv)); level(store.get('level') || '');
 
 const wipe = document.getElementById('wipe');
-if (wipe) wipe.onclick = () => { try { Object.keys(localStorage).filter(k => k.startsWith('ba-')).forEach(k => localStorage.removeItem(k)); Object.keys(sessionStorage).filter(k => k.startsWith('ba-')).forEach(k => sessionStorage.removeItem(k)) } catch {} wipe.textContent = T('Silindi', 'Deleted'); setTimeout(() => location.reload(), 700) };
+if (wipe) wipe.onclick = () => { try { Object.keys(localStorage).filter(k => k.startsWith('ba-') || k == 'a11y').forEach(k => localStorage.removeItem(k)); Object.keys(sessionStorage).filter(k => k.startsWith('ba-')).forEach(k => sessionStorage.removeItem(k)) } catch {} wipe.textContent = T('Silindi', 'Deleted'); setTimeout(() => location.reload(), 700) };
 
 // Testler / Quizzes
 const qd = document.getElementById('quizdata');

@@ -38,10 +38,10 @@ On stakeholder analysis: Mitchell, R. K., Agle, B. R. and Wood, D. J. (1997). [T
 
 ## Privacy
 
-The site asks for no name, email or location. It uses no cookies, ads or tracking. Your test answers and level stay in your browser only. You can delete them with the button at the bottom of the page. On a shared computer, delete them when you finish.
+The site asks for no name, email or location. It uses no cookies, ads or tracking. Your test answers, level and accessibility settings stay in your browser only. You can delete them with the button at the bottom of the page. On a shared computer, delete them when you finish.
 
 ## Copyright and licence
 
 **© 2026 cyamanlar.** cyamanlar is the copyright holder of the original texts, questions, slides, pictures and games on this site. The texts of laws, the sources quoted and the Overpass font are not included.
 
-Texts, questions and pictures are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the MIT licence. You may use and change them if you give this name, the site address and the licence. Say so if you made changes. Suggested citation: cyamanlar (2026). City and Climate Workshop, version 1.2.2. https://cyamanlar.github.io/city-climate-workshop/ The Overpass font is distributed under the SIL Open Font License.
+Texts, questions and pictures are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the MIT licence. You may use and change them if you give this name, the site address and the licence. Say so if you made changes. Suggested citation: cyamanlar (2026). City and Climate Workshop, version 1.3.0. https://cyamanlar.github.io/city-climate-workshop/ The Overpass font is distributed under the SIL Open Font License.

@@ -2,7 +2,9 @@
 // Oyunların ortak yardımcıları / Helpers shared by the games
 const $ = s => document.querySelector(s);
 const el = h => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild };
-const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let calm;   // sistem ayarı ya da panel hareketi kapatır / the system setting or the panel stops motion
+const setCalm = () => { calm = matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.hasAttribute('data-still-on') };
+setCalm(); document.addEventListener('a11ychange', setCalm);
 const LANG = document.documentElement.lang;
 const mt = x => Math.round(x).toLocaleString(LANG == 'tr' ? 'tr-TR' : 'en-US');
 const shuf = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } return a };

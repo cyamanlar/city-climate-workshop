@@ -27,7 +27,9 @@ Every page has a TR and EN button and a high school or university level. Each to
 
 **Edit:** change the files in `ogrenci/`, then run `pip install markdown` and `python ogrenci/build.py`. Do not edit `docs/` by hand.
 
-**Privacy:** no names, no cookies, no tracking. Test answers stay in the student's browser.
+**Privacy:** no names, no cookies, no tracking. Test answers and accessibility settings stay in the student's browser.
+
+**Accessibility:** every page starts with an Accessibility button for text size, contrast, spacing and motion. The site was checked against WCAG 2.2 AA and is not yet tested with disabled users. See the [accessibility statement](https://cyamanlar.github.io/city-climate-workshop/en/accessibility.html).
 
 **Limits:** only the main laws were compared with the official text on 26 December 2026, and the climate plan regulation on 27 December 2026. No lawyer has read the course. Not yet tested with students. We suggest an expert reads it before classroom use. English texts are teaching summaries, not official translations of the laws.
 
@@ -80,9 +82,13 @@ python ogrenci/build.py
 
 Bir metni değiştirdiğinde iki dili birlikte güncelle. Çevirisi eksik slaytta derleme durur.
 
+### Erişilebilirlik
+
+Her sayfa yazı boyutu, kontrast, harf aralığı ve hareket ayarları için Erişilebilirlik düğmesiyle başlar. Site WCAG 2.2 AA düzeyine göre kontrol edildi, engelli kullanıcılarla henüz denenmedi. [Erişilebilirlik beyanı](https://cyamanlar.github.io/city-climate-workshop/tr/accessibility.html).
+
 ### Gizlilik
 
-Site ad ya da e-posta istemez, çerez ve izleme kodu kullanmaz, veri göndermez. Test yanıtları yalnızca öğrencinin tarayıcısında durur.
+Site ad ya da e-posta istemez, çerez ve izleme kodu kullanmaz, veri göndermez. Test yanıtları ve erişilebilirlik ayarları yalnızca öğrencinin tarayıcısında durur.
 
 ### Bilinen sınırlar
 
@@ -100,4 +106,6 @@ Bu depodaki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahib
 
 Texts and pictures / metin ve görseller: [CC BY 4.0](LICENSE-CONTENT.md). Code / kod: [MIT](LICENSE). Overpass font / yazı tipi: [SIL OFL](ogrenci/static/fonts/OFL.txt).
 
-Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.2.2. https://cyamanlar.github.io/city-climate-workshop/
+Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.3.0. https://cyamanlar.github.io/city-climate-workshop/
+
+© 2026 cyamanlar · [github.com/cyamanlar/city-climate-workshop](https://github.com/cyamanlar/city-climate-workshop) · CC BY 4.0 (metin / text), MIT (kod / code) · city-climate-workshop v1.3.0
