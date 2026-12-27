@@ -7,22 +7,32 @@ It was designed for high school grades 9-12 and university years 1-2. The text, 
 
 ## Outcomes, activities and assessment
 
-| Chapter and outcome | Bloom level | Learning activity | Assessment |
+| Topic and outcome | Bloom level | Learning activity | Assessment |
 | --- | --- | --- | --- |
-| 1.1 Tells apart city, town and municipality | Understand | Three words, slides | Pre-test 1, final test 1 and 2 |
-| 1.2 Sends a request to the right institution | Apply | Game: Whose Door? | Pre-test 3, final test 3 and 4, game result |
-| 1.3 Compares central and decentralized administration | Analyse | Comparison table | Pre-test 2, final test 5 and 6 |
-| 1.4 Evaluates the limits of tutelage | Evaluate | Case question | Final test 7 and 8, written task |
-| 2.1 Tells apart the roles of the three bodies | Understand | Class council | Final test 1 and 2 |
-| 2.2 Separates metropolitan and district work | Apply | Game: Call Centre 153, round one | Pre-test 2 and 3, final test 4, 5 and 6 |
-| 2.3 Draws the decision path with time limits | Apply | Decision path drawing, round two of the game | Final test 3 and 7, drawing |
-| 2.4 Evaluates stakeholders with three criteria | Evaluate | Stakeholder table | Final test 8, rubric |
-| 3.1 Tells apart tax, fee, levy and charge | Understand | Text and slides | Final test 1 |
-| 3.2 Interprets the revenue chart | Analyse | Chart reading | Pre-test 2, final test 6 and 8, class discussion |
-| 3.3 Calculates the debt limit | Apply | Worked example | Pre-test 5, final test 2 and 3 |
-| 3.4 Builds and defends a plan with three sources | Create | Game: Budget Master, Neighbourhood budget | Final test 4, 5 and 7, reasons in the game, rubric |
+| **City and municipality** | | | |
+| 1. Tells apart city, town and municipality | Understand | Three words, slides | Pre-test 1, final test 1 and 2 |
+| 2. Sends a request to the right institution | Apply | Game: Whose Door? | Pre-test 3, final test 3 and 4, game result |
+| 3. Compares central and decentralized administration | Analyse | Comparison table | Pre-test 2, final test 5 and 6 |
+| 4. Evaluates the limits of tutelage | Evaluate | Case question | Final test 7 and 8, written task |
+| **Services and decisions** | | | |
+| 1. Tells apart the roles of the three bodies | Understand | Class council | Final test 1 and 2 |
+| 2. Separates metropolitan and district work | Apply | Game: Call Centre 153, round one | Pre-test 2 and 3, final test 4, 5 and 6 |
+| 3. Draws the decision path with time limits | Apply | Decision path drawing, round two of the game | Final test 3 and 7, drawing |
+| 4. Evaluates stakeholders with three criteria | Evaluate | Stakeholder table | Final test 8, rubric |
+| **Budget and finance** | | | |
+| 1. Tells apart tax, fee, levy and charge | Understand | Text and slides | Final test 1 |
+| 2. Interprets the revenue chart | Analyse | Chart reading | Pre-test 2, final test 6 and 8, class discussion |
+| 3. Calculates the debt limit | Apply | Worked example | Pre-test 5, final test 2 and 3 |
+| 4. Builds and defends a plan with three sources | Create | Game: Budget Master, Neighbourhood budget | Final test 4, 5 and 7, reasons in the game, rubric |
+| **Climate plan** | | | |
+| 1. Tells apart mitigation and adaptation, links work to a national document | Analyse | Document table, target step of the game | Pre-test 1, final test 1 and 2 |
+| 2. Compares the climate risk of districts | Analyse | Akçadere table, risk step of the game | Pre-test 2, final test 3 and 4 |
+| 3. Tests and calculates a reduction target | Apply | “Compared with what?” chart | Pre-test 3, final test 5 and 6 |
+| 4. Writes an action card shared by institutions | Create | Game: Climate Plan Desk, class climate board | Pre-test 4 and 5, final test 7 and 8, rubric |
 
 Every final test question belongs to an outcome and does not repeat a game event. Multiple-choice questions measure the first three levels. For evaluating and creating, always use the written or spoken task.
+
+The topics can be read in order, but each one also works alone. If you only teach the climate plan, first read the part on the two arms of the state in **City and municipality**.
 
 ## Lesson plan, high school (two lessons of 80 minutes)
 
@@ -31,7 +41,7 @@ Every final test question belongs to an outcome and does not repeat a game event
 | Time | What happens? | What does the teacher do? |
 | --- | --- | --- |
 | 0-10 | Pre-test, alone | Gives no answers, asks for guesses |
-| 10-40 | Read the chapter or slides together | Stops at each diagram and asks “Who does this in your neighbourhood?” |
+| 10-40 | Read the topic or slides together | Stops at each diagram and asks “Who does this in your neighbourhood?” |
 | 40-70 | Game, in pairs | Has students read the reason for each mistake aloud |
 | 70-80 | Exit card: one thing I learned, one question I have | Chooses two questions for the next lesson |
 
@@ -40,7 +50,7 @@ Every final test question belongs to an outcome and does not repeat a game event
 | Time | What happens? | What does the teacher do? |
 | --- | --- | --- |
 | 0-5 | Two questions from the exit cards | Asks the class for answers first |
-| 5-55 | Group task at the end of the chapter (50 minutes) | Gives out roles and calls the time at minutes 20 and 40 |
+| 5-55 | Group task at the end of the topic (50 minutes) | Gives out roles and calls the time at minutes 20 and 40 |
 | 55-67 | Final test, alone | Has students copy their result, which also shows the number of attempts |
 | 67-80 | Read the reasons for wrong answers together | Returns to the two outcomes with most mistakes |
 
@@ -76,6 +86,8 @@ We suggest at least 3 in every criterion for a pass. Change the weights to fit y
 - Calm mode in Call Centre 153 has no timer. Choose it for students with reading or attention difficulties, or who use a keyboard.
 - Budget Master asks “Why this money?” for every project. Discuss the pairs that do not fit in class. In the first game, have students say their reasons aloud.
 - The unlawful tax in Budget Master is there on purpose. Open Constitution Art. 73 with students who choose it.
+- In Climate Plan Desk no plan gives full protection. Compare the baskets of two groups and ask “Who did you leave without protection?”
+- In the same game, give one student the role of governor, one the water works and one the health directorate. Each role defends its own decisions.
 - Without internet, download the repository and open `docs/index.html`. Everything runs on the computer.
 
 ## Accessibility

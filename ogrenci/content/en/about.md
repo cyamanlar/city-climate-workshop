@@ -7,7 +7,7 @@ City and Climate Workshop is an open course that explains local government and c
 
 ## Limits you should know
 
-- Texts, questions and translations were prepared with the help of AI. The main laws of the course (the Constitution, 5393, 5216, 5355, 5779, 2464, 1319, 2560 and 7552) were compared with the text on mevzuat.gov.tr on 26 December 2026. For other laws and regulations, secondary texts or texts with an unclear date were also used. No lawyer has read the course. We suggest that an expert reads the course before classroom use.
+- Texts, questions and translations were prepared with the help of AI. The main laws of the course (the Constitution, 5393, 5216, 5355, 5779, 2464, 1319, 2560 and 7552) were compared with the text on mevzuat.gov.tr on 26 December 2026. For other laws and regulations, secondary texts or texts with an unclear date were also used. For the climate plan topic, the YİDEP Regulation, the YİDEP Technical Guide, its first supplementary document and the relevant parts of the adaptation plan 2026-2035 were read on 27 December 2026. The mitigation plan, the nationally determined contribution and the Long-Term Climate Strategy were not read in full. Only their basic facts are used. No lawyer has read the course. We suggest that an expert reads the course before classroom use.
 - There is no student data yet that shows the course improves learning.
 - Laws change. Check the article at the link before you use it in homework.
 - Times, points and amounts in the games are assumptions. They are listed under each game.
@@ -15,7 +15,7 @@ City and Climate Workshop is an open course that explains local government and c
 
 ## Primary sources
 
-The laws are in Turkish.
+The laws and most national documents are in Turkish.
 
 - [Constitution](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2709.pdf)
 - [Municipal Law 5393](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5393.pdf)
@@ -25,6 +25,12 @@ The laws are in Turkish.
 - [Law 5779 on revenue shares](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5779.pdf)
 - [Law 2464 on Municipal Revenues](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2464.pdf)
 - [Climate Law 7552](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf)
+- [YİDEP Regulation](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.46234.pdf)
+- [YİDEP Technical Guide and supplements](https://www.iklim.gov.tr/yidep-teknik-kilavuzu-ve-tamamlayici-dokumanlari-yayinlandi-duyuru-1054)
+- [Climate Change Adaptation Strategy and Action Plan 2026-2035](https://iklim.gov.tr/iklim-degisikligine-uyum-stratejisi-ve-eylem-plani-2026-2035-yayimlandi-haber-7063)
+- [Climate Change Mitigation Strategy and Action Plan 2026-2035](https://iklim.gov.tr/db/turkce/haberler/files/azaltim2026_EN.pdf)
+- [Second Nationally Determined Contribution, NDC 3.0](https://iklim.gov.tr/en/turkiye-submits-its-second-nationally-determined-contribution-to-the-united-nations-news-4640)
+- [Long-Term Climate Strategy](https://unfccc.int/sites/default/files/resource/Turkiye_Long_Term_Climate_Strategy.pdf)
 - [Presidency of Türkiye, 2025 General Activity Report](https://www.sbb.gov.tr/wp-content/uploads/2026/06/2025-Yili-Genel-Faaliyet-Raporu.pdf)
 - [IPCC AR6 WG3, Chapter 8: Urban systems](https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-8/)
 
@@ -38,4 +44,4 @@ The site asks for no name, email or location. It uses no cookies, ads or trackin
 
 **© 2026 cyamanlar.** cyamanlar is the copyright holder of the original texts, questions, slides, pictures and games on this site. The texts of laws, the sources quoted and the Overpass font are not included.
 
-Texts, questions and pictures are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the MIT licence. You may use and change them if you give this name, the site address and the licence. Say so if you made changes. Suggested citation: cyamanlar (2026). City and Climate Workshop, version 1.1.5. https://cyamanlar.github.io/city-climate-workshop/ The Overpass font is distributed under the SIL Open Font License.
+Texts, questions and pictures are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the MIT licence. You may use and change them if you give this name, the site address and the licence. Say so if you made changes. Suggested citation: cyamanlar (2026). City and Climate Workshop, version 1.2.0. https://cyamanlar.github.io/city-climate-workshop/ The Overpass font is distributed under the SIL Open Font License.

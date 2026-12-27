@@ -1,5 +1,5 @@
 // © 2026 cyamanlar, MIT
-// Üç oyunun ortak yardımcıları / Helpers shared by the three games
+// Oyunların ortak yardımcıları / Helpers shared by the games
 const $ = s => document.querySelector(s);
 const el = h => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild };
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;

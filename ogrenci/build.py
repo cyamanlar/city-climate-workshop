@@ -15,22 +15,25 @@ OUT = SRC.parent / "docs"
 # The copyright holder is set here. Also change LICENSE, LICENSE-CONTENT.md, README and about.md.
 OWNER, YEAR, SITE = "cyamanlar", 2026, "https://cyamanlar.github.io/city-climate-workshop/"
 COPY = f"© {YEAR} {OWNER}"
-VERSION, CHECKED = "1.1.5", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
+VERSION, CHECKED = "1.2.0", {"tr": "26 Aralık 2026", "en": "26 December 2026"}
 LANGS = ("tr", "en")
+# Konular ve dosya adları. Yeni konu eklemek için buraya bir satır yaz, sonra aynı adla kaynakları ekle.
+# Topics and file names. To add a topic, add a line here and then add sources with the same name.
+SLUG = {1: "city-and-municipality", 2: "services-and-decisions", 3: "budget-and-finance", 4: "climate-plan"}
 QUIZ = runpy.run_path(str(SRC / "quiz/quiz.py"))["Q"]
 TERMS = runpy.run_path(str(SRC / "content/glossary.py"))["TERMS"]
 SVG_LABELS = {"Kent silueti, ortada bayraklı bir belediye binası ve önünde yol": "City skyline with a town hall and flag in the middle and a road in front"}
 
 UI = {
- "tr": dict(brand="Kent ve İklim Atölyesi", skip="İçeriğe geç", home="Ana sayfa", chapter="Bölüm", glossary="Sözlük", teachers="Öğretmenler", about="Hakkında", langlabel="Sayfa dili", menu="Ana menü",
-   level="Düzeyini seç", all="Hepsi", lise="Lise", uni="Üniversite", goals="Bu bölümün sonunda", toc="Bu bölümde", read="Bölümü oku", slides="Sunum", game="Oyun", prev="Önceki", next="Sonraki",
-   notes="Anlatım notları", showall="Tümünü göster", answer="Yanıtı göster", nojs="Test için tarayıcında JavaScript açık olmalı.", play="Oyunu aç", back="Bölüme dön",
+ "tr": dict(brand="Kent ve İklim Atölyesi", skip="İçeriğe geç", home="Ana sayfa", glossary="Sözlük", teachers="Öğretmenler", about="Hakkında", langlabel="Sayfa dili", menu="Ana menü",
+   topic="Konu", level="Düzeyini seç", all="Hepsi", lise="Lise", uni="Üniversite", goals="Bu konunun sonunda", toc="Bu sayfada", read="Konuyu oku", slides="Sunum", game="Oyun", prev="Önceki", next="Sonraki",
+   notes="Anlatım notları", showall="Tümünü göster", answer="Yanıtı göster", nojs="Test için tarayıcında JavaScript açık olmalı.", play="Oyunu aç", back="Konuya dön",
    foot="Kent ve İklim Atölyesi, eğitim amaçlı hazırlanmış bağımsız ve ücretsiz bir kaynaktır. Hiçbir kurumun resmi yayını değildir, hiçbir kurumla resmi bağı yoktur. İçerik yapay zekâ desteğiyle hazırlandı. Başlıca kanunlar {d} tarihinde kontrol edildi, bir hukukçu okumadı. Hukuki görüş yerine geçmez.",
    priv="Bu site ad, e-posta ya da konum istemez ve veri göndermez. Test yanıtların yalnızca bu cihazda durur.", wipe="Bu cihazdaki kayıtlarımı sil", lic="Bu sitedeki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahibi: {o}. Metin ve görseller CC BY 4.0, kod MIT lisansıyla paylaşılır. Kullanırken bu adı ve site adresini yaz.", ver="Sürüm",
    search="Terim ara", terms="terim", slidenav="Slayt denetimleri"),
- "en": dict(brand="City and Climate Workshop", skip="Skip to content", home="Home", chapter="Chapter", glossary="Glossary", teachers="Teachers", about="About", langlabel="Page language", menu="Main menu",
-   level="Choose your level", all="All", lise="High school", uni="University", goals="By the end of this chapter you", toc="In this chapter", read="Read the chapter", slides="Slides", game="Game", prev="Previous", next="Next",
-   notes="Speaker notes", showall="Show all", answer="Show answer", nojs="The test needs JavaScript in your browser.", play="Open the game", back="Back to the chapter",
+ "en": dict(brand="City and Climate Workshop", skip="Skip to content", home="Home", glossary="Glossary", teachers="Teachers", about="About", langlabel="Page language", menu="Main menu",
+   topic="Topic", level="Choose your level", all="All", lise="High school", uni="University", goals="By the end of this topic you", toc="On this page", read="Read the topic", slides="Slides", game="Game", prev="Previous", next="Next",
+   notes="Speaker notes", showall="Show all", answer="Show answer", nojs="The test needs JavaScript in your browser.", play="Open the game", back="Back to the topic",
    foot="City and Climate Workshop is an independent and free resource made for education. It is not an official publication of any institution and has no official link to one. The content was prepared with the help of AI. The main laws were checked on {d}. No lawyer has read the course. This is not legal advice. English texts are teaching summaries, not official translations.",
    priv="This site asks for no name, email or location and sends no data. Your test answers stay on this device only.", wipe="Delete my records on this device", lic="Copyright holder of the original texts, questions, slides, pictures and games on this site: {o}. Texts and pictures are shared under CC BY 4.0, code under MIT. When you use them, give this name and the site address.", ver="Version",
    search="Search for a term", terms="terms", slidenav="Slide controls"),
@@ -69,7 +72,7 @@ def pick(text, lang):
 def page(lang, name, title, desc, body, current="", scripts="", css=""):
     u, o = UI[lang], "en" if lang == "tr" else "tr"
     cur = lambda n: ' aria-current="page"' if n == current else ""
-    nav = "".join(f'<a href="chapter-{n}.html"{cur(n)}>{u["chapter"]} {n}</a>' for n in (1, 2, 3))
+    nav = "".join(f'<a href="{SLUG[n]}.html"{cur(n)}>{META[n, lang][0]["menu"]}</a>' for n in SLUG)
     nav += "".join(f'<a href="{f}.html"{cur(f)}>{u[f]}</a>' for f in ("glossary", "teachers", "about"))
     langs = "".join(f'<a href="{"" if l == lang else "../" + l + "/"}{name}" hreflang="{l}" lang="{l}" title="{t}"' + (' aria-current="true"' if l == lang else " data-swap") + f'>{l.upper()}</a>' for l, t in (("tr", "Türkçe"), ("en", "English")))
     doc = f"""<!doctype html>
@@ -111,6 +114,8 @@ SEG = re.compile(r"<(p|h1|h2|h3|th|td|aside)\b([^>]*)>(.*?)</\1>", re.S)
 
 
 def en_number(s):
+    if re.fullmatch(r"\d+,\d+", s):   # yalnızca ondalık sayı / a decimal number alone
+        return s.replace(",", ".")
     s = re.sub(r"%(\d+),(\d+)", r"\1.\2%", s)
     s = re.sub(r"%(\d+)", r"\1%", s)
     return re.sub(r"\b(\d{1,3})\.(\d{3})\b", r"\1,\2", s)
@@ -120,14 +125,14 @@ TIGHT = {(3, "pay", "en"), (3, "menu", "en")}   # uzun İngilizce tablolar / lon
 
 
 def load_deck(n, lang):
-    t = (SRC / f"slides/tr/deck-{n}.html").read_text(encoding="utf-8")
+    t = (SRC / f"slides/tr/{SLUG[n]}.html").read_text(encoding="utf-8")
     if lang == "en":
-        m = json.loads((SRC / f"slides/en/deck-{n}.json").read_text(encoding="utf-8"))
+        m = json.loads((SRC / f"slides/en/{SLUG[n]}.json").read_text(encoding="utf-8"))
 
         def sub(g):
             k = g[3].strip()
             if k not in m and re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]", re.sub("<[^>]+>", "", k)):
-                raise SystemExit(f"deck-{n}: çevirisi eksik / missing translation: {k[:80]}")
+                raise SystemExit(f"{SLUG[n]}: çevirisi eksik / missing translation: {k[:80]}")
             return f"<{g[1]}{g[2]}>{m.get(k) or en_number(k)}</{g[1]}>"
         t = SEG.sub(sub, t).replace(' lang="en"', ' lang="tr"')
         for a, b in SVG_LABELS.items():
@@ -165,7 +170,7 @@ def load_deck(n, lang):
     return out
 
 
-DECKS = {(n, l): load_deck(n, l) for n in (1, 2, 3) for l in LANGS}
+DECKS = {(n, l): load_deck(n, l) for n in SLUG for l in LANGS}
 
 
 # Slaytta görünen imza. Ekran okuyucu her slaytta yinelemesin, künye sayfanın altında yazıyor.
@@ -180,7 +185,7 @@ def figure(n, lang, sid):
     return f'<div class="slide"><section class="{s["cls"]}">{b}{MARK}</section></div>'
 
 
-# ---- Bölümler / Chapters ----
+# ---- Konular / Topics ----
 MD = lambda t: re.sub(r"<table>.*?</table>", lambda m: f'<div class="tw" tabindex="0">{m[0]}</div>', markdown.markdown(t, extensions=["tables", "sane_lists"]), flags=re.S)
 
 
@@ -226,8 +231,8 @@ def head(path):
     return meta, body
 
 
-GAMES = {(n, l): head(SRC / f"games/game-{n}.html") for n in (1, 2, 3) for l in LANGS}
-META = {(n, l): head(SRC / f"content/{l}/chapter-{n}.md") for n in (1, 2, 3) for l in LANGS}
+GAMES = {(n, l): head(SRC / f"games/{SLUG[n]}.html") for n in SLUG for l in LANGS}
+META = {(n, l): head(SRC / f"content/{l}/{SLUG[n]}.md") for n in SLUG for l in LANGS}
 
 
 def chapter(n, lang):
@@ -240,7 +245,7 @@ def chapter(n, lang):
             return f'<div class="quiz" id="q-{k[:-4]}"><noscript>{u["nojs"]}</noscript></div>'
         if k == "game":
             g = GAMES[n, lang][0]
-            return f'<div class="box"><h3>{pick(g["title"], lang)}</h3><p>{pick(g["lead"], lang)}</p><a class="btn" href="game-{n}.html">{u["play"]}</a></div>'
+            return f'<div class="box"><h3>{pick(g["title"], lang)}</h3><p>{pick(g["lead"], lang)}</p><a class="btn" href="{SLUG[n]}-game.html">{u["play"]}</a></div>'
         raise SystemExit(f"bilinmeyen yer tutucu: {k}")
     h = blocks(body, lang, sub)
     c, toc = [0], []
@@ -250,18 +255,18 @@ def chapter(n, lang):
         toc.append((f"s{c[0]}", re.sub("<[^>]+>", "", g[1])))
         return f'<h2 id="s{c[0]}">{g[1]}</h2>'
     h = re.sub(r"<h2>(.*?)</h2>", hid, h)
-    data = {"ch": n, **{t: [(q[5] if lang == "en" else q[4]) + [q[3] if lang == "en" else q[2]] for q in QUIZ[n] if q[0] == t] for t in ("pre", "post")}}
-    prv = f'<a class="btn alt" href="chapter-{n-1}.html">{u["prev"]}: {META[n-1, lang][0]["title"]}</a>' if n > 1 else f'<a class="btn alt" href="index.html">{u["home"]}</a>'
-    nxt = f'<a class="btn" href="chapter-{n+1}.html">{u["next"]}: {META[n+1, lang][0]["title"]}</a>' if n < 3 else f'<a class="btn" href="glossary.html">{u["glossary"]}</a>'
+    data = {"ch": n, "title": m["title"], **{t: [(q[5] if lang == "en" else q[4]) + [q[3] if lang == "en" else q[2]] for q in QUIZ[n] if q[0] == t] for t in ("pre", "post")}}
+    prv = f'<a class="btn alt" href="{SLUG[n-1]}.html">{u["prev"]}: {META[n-1, lang][0]["title"]}</a>' if n > 1 else f'<a class="btn alt" href="index.html">{u["home"]}</a>'
+    nxt = f'<a class="btn" href="{SLUG[n+1]}.html">{u["next"]}: {META[n+1, lang][0]["title"]}</a>' if n + 1 in SLUG else f'<a class="btn" href="glossary.html">{u["glossary"]}</a>'
     b = f"""<article class="prose"><h1>{m["title"]}</h1><p class="lead">{m["lead"]}</p>
-<div class="row"><a class="btn" href="slides-{n}.html">{u["slides"]}</a><a class="btn" href="game-{n}.html">{u["game"]}: {pick(GAMES[n, lang][0]["title"], lang)}</a><span class="mut">{m["time"]}</span></div>
+<div class="row"><a class="btn" href="{SLUG[n]}-slides.html">{u["slides"]}</a><a class="btn" href="{SLUG[n]}-game.html">{u["game"]}: {pick(GAMES[n, lang][0]["title"], lang)}</a><span class="mut">{m["time"]}</span></div>
 {picker(lang)}
 <div class="cols goals"><div class="box"><h2>{u["goals"]}</h2><ul>{"".join(f"<li>{o}</li>" for o in m["o"])}</ul></div><nav class="box" aria-label="{u["toc"]}"><h2>{u["toc"]}</h2><ol class="toc">{"".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)}</ol></nav></div>
 {h}</article>
 <div class="pn">{prv}{nxt}</div>"""
     js = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     b += f'\n<script type="application/json" id="quizdata">{js}</script>'
-    page(lang, f"chapter-{n}.html", m["title"], m["lead"], b, n)
+    page(lang, f"{SLUG[n]}.html", m["title"], m["lead"], b, n)
 
 
 def slides(n, lang):
@@ -269,30 +274,30 @@ def slides(n, lang):
     s = ""
     for i, x in enumerate(D, 1):
         s += f'<div class="slidebox" id="{x["id"]}"><div class="slide"><section class="{x["cls"]}">{x["body"]}' + ("" if x["cls"] == "cover" else f'<p class="num">{i}/{len(D)}</p>') + MARK + "</section></div>" + (f'<div class="note sn" hidden><p>{x["note"]}</p></div>' if x["note"] else "") + "</div>\n"
-    b = f"""<div class="sbar" id="bar" role="group" aria-label="{u["slidenav"]}" hidden><button class="btn step1" id="prev" type="button">{u["prev"]}</button><output class="step1" id="pos" aria-live="polite"></output><button class="btn step1" id="next" type="button">{u["next"]}</button><button class="btn alt" id="notes" type="button" aria-pressed="false">{u["notes"]}</button><button class="btn alt" id="all" type="button">{u["showall"]}</button><a class="btn alt" href="chapter-{n}.html">{u["read"]}</a><a class="btn alt" href="game-{n}.html">{u["game"]}</a></div>
+    b = f"""<div class="sbar" id="bar" role="group" aria-label="{u["slidenav"]}" hidden><button class="btn step1" id="prev" type="button">{u["prev"]}</button><output class="step1" id="pos" aria-live="polite"></output><button class="btn step1" id="next" type="button">{u["next"]}</button><button class="btn alt" id="notes" type="button" aria-pressed="false">{u["notes"]}</button><button class="btn alt" id="all" type="button">{u["showall"]}</button><a class="btn alt" href="{SLUG[n]}.html">{u["read"]}</a><a class="btn alt" href="{SLUG[n]}-game.html">{u["game"]}</a></div>
 <div id="deck">{s}</div>"""
-    page(lang, f"slides-{n}.html", f'{u["slides"]} {n}: {m["title"]}', m["lead"], b, n)
+    page(lang, f"{SLUG[n]}-slides.html", f'{u["slides"]}: {m["title"]}', m["lead"], b, n)
 
 
 def game(n, lang):
     u, (m, body) = UI[lang], GAMES[n, lang]
     t, lead, body = pick(m["title"], lang), pick(m["lead"], lang), pick(body, lang)
     play, after = body.split("<!--after-->")
-    refl = (SRC / f"content/{lang}/after-game-{n}.md").read_text(encoding="utf-8")
-    b = f"""<h1>{t}</h1><p class="lead">{lead}</p><p class="mut">{pick(m["time"], lang)}. {u["chapter"]} {n}: <a href="chapter-{n}.html">{META[n, lang][0]["title"]}</a></p>
+    refl = (SRC / f"content/{lang}/{SLUG[n]}-after-game.md").read_text(encoding="utf-8")
+    b = f"""<h1>{t}</h1><p class="lead">{lead}</p><p class="mut">{pick(m["time"], lang)}. {u["topic"]}: <a href="{SLUG[n]}.html">{META[n, lang][0]["title"]}</a></p>
 <div class="game">{play}</div>
 <p class="wm" aria-hidden="true">{COPY}</p>
 <div class="prose">{blocks(refl, lang)}{after}</div>
-<div class="pn"><a class="btn alt" href="chapter-{n}.html">{u["back"]}</a>""" + (f'<a class="btn" href="chapter-{n+1}.html">{u["next"]}: {META[n+1, lang][0]["title"]}</a>' if n < 3 else "") + "</div>"
-    (OUT / lang / f"game-{n}.js").write_text(pick((SRC / f"games/game-{n}.js").read_text(encoding="utf-8"), lang), encoding="utf-8")
-    page(lang, f"game-{n}.html", t, lead, b, n, f'\n<script src="../assets/game.js"></script>\n<script src="game-{n}.js"></script>', '\n<link rel="stylesheet" href="../assets/game.css">')
+<div class="pn"><a class="btn alt" href="{SLUG[n]}.html">{u["back"]}</a>""" + (f'<a class="btn" href="{SLUG[n+1]}.html">{u["next"]}: {META[n+1, lang][0]["title"]}</a>' if n + 1 in SLUG else "") + "</div>"
+    (OUT / lang / f"{SLUG[n]}-game.js").write_text(pick((SRC / f"games/{SLUG[n]}.js").read_text(encoding="utf-8"), lang), encoding="utf-8")
+    page(lang, f"{SLUG[n]}-game.html", t, lead, b, n, f'\n<script src="../assets/game.js"></script>\n<script src="{SLUG[n]}-game.js"></script>', '\n<link rel="stylesheet" href="../assets/game.css">')
 
 
 def glossary(lang):
     u, i = UI[lang], (0, 1) if lang == "tr" else (1, 0)
     abc = "aâbcçdefgğhıiîjklmnoöpqrsştuüvwxyz"
     key = lambda s: [abc.find(c) if c in abc else -1 for c in s.replace("İ", "i").replace("I", "ı" if lang == "tr" else "i").lower()]
-    rows = "".join(f'<div><dt>{t[i[0]]} <span lang="{"en" if lang == "tr" else "tr"}">{t[i[1]]}</span></dt><dd>{t[2 + i[0]]} <a href="chapter-{t[5]}.html">{u["chapter"]} {t[5]}</a>{", " + (t[4] if lang == "tr" else en_ref(t[4])) if t[4] else ""}</dd></div>' for t in sorted(TERMS, key=lambda t: key(t[i[0]])))
+    rows = "".join(f'<div><dt>{t[i[0]]} <span lang="{"en" if lang == "tr" else "tr"}">{t[i[1]]}</span></dt><dd>{t[2 + i[0]]} <a href="{SLUG[t[5]]}.html">{META[t[5], lang][0]["menu"]}</a>{", " + (t[4] if lang == "tr" else en_ref(t[4])) if t[4] else ""}</dd></div>' for t in sorted(TERMS, key=lambda t: key(t[i[0]])))
     lead = {"tr": "Türkçe terim, İngilizcesi ve bir cümlelik açıklaması.", "en": "The English term, the Turkish one and a one-sentence explanation. You need the Turkish word to search the laws."}[lang]
     page(lang, "glossary.html", u["glossary"], lead, f'<h1>{u["glossary"]}</h1><p class="lead">{lead}</p><label for="find"><b>{u["search"]}</b></label><br><input class="find" id="find" type="search" autocomplete="off"> <span id="found" class="mut" aria-live="polite">{len(TERMS)} {u["terms"]}</span><dl class="gl">{rows}</dl>', "glossary")
 
@@ -309,7 +314,7 @@ def simple(lang, name):
     if name == "teachers":   # yanıt anahtarı / answer key
         for n in QUIZ:
             for t, lab in (("pre", {"tr": "Ön test", "en": "Pre-test"}), ("post", {"tr": "Son test", "en": "Final test"})):
-                key += f'<details class="qa"><summary>{UI[lang]["chapter"]} {n}, {lab[lang]}</summary><ol>' + "".join(f'<li>{(q[5] if lang == "en" else q[4])[0]} <b>{(q[5] if lang == "en" else q[4])[1]}.</b> <span class="mut">{q[3] if lang == "en" else q[2]}{", " + {"tr": "kazanım", "en": "outcome"}[lang] + " " + q[1] if q[1] else ""}</span></li>' for q in QUIZ[n] if q[0] == t) + "</ol></details>"
+                key += f'<details class="qa"><summary>{META[n, lang][0]["menu"]}: {lab[lang]}</summary><ol>' + "".join(f'<li>{(q[5] if lang == "en" else q[4])[0]} <b>{(q[5] if lang == "en" else q[4])[1]}.</b> <span class="mut">{q[3] if lang == "en" else q[2]}{", " + {"tr": "kazanım", "en": "outcome"}[lang] + " " + q[1].split(".")[1] if q[1] else ""}</span></li>' for q in QUIZ[n] if q[0] == t) + "</ol></details>"
     b = blocks(body, lang, lambda k, a: key)
     page(lang, f"{name}.html", m["title"], m["lead"], f'<article class="prose"><h1>{m["title"]}</h1><p class="lead">{m["lead"]}</p>{b}</article>', name)
 
@@ -317,14 +322,15 @@ def simple(lang, name):
 SKY = '<svg viewBox="0 0 560 300" aria-hidden="true" preserveAspectRatio="xMidYMax slice"><g fill="#9CC3E4"><path d="M0 130h50v130H0zM62 160h46v100H62zM120 110h54v150h-54zM330 120h50v140h-50zM392 90h58v170h-58zM462 140h44v120h-44zM516 104h44v156h-44z"/></g><g fill="#5F93C9"><path d="M30 170h56v90H30zM420 150h60v110h-60zM500 180h60v80h-60z"/></g><path d="M182 150L252 104l70 46z" fill="#B71C2E"/><path d="M190 150h124v110H190z" fill="#fff"/><path d="M204 164h14v82h-14zM230 164h14v82h-14zM262 164h14v82h-14zM288 164h14v82h-14z" fill="#C6D3E2"/><path d="M242 210h22v50h-22z" fill="#10233F"/><path d="M252 104V66l34 11-34 11" fill="#B71C2E" stroke="#10233F" stroke-width="4"/><path d="M0 260h560v40H0z" fill="#6D829D"/><path d="M0 280h560" stroke="#fff" stroke-width="4" stroke-dasharray="30 22"/><g transform="translate(36 236)"><rect width="104" height="38" rx="8" fill="#1446A0"/><path d="M10 8h22v14H10zM38 8h22v14H38zM66 8h22v14H66z" fill="#DDEBFA"/><circle cx="26" cy="40" r="9" fill="#10233F"/><circle cx="80" cy="40" r="9" fill="#10233F"/></g><g fill="#3D8B4A"><circle cx="346" cy="236" r="18"/><circle cx="376" cy="230" r="22"/></g><path d="M343 248h6v14h-6zM373 246h6v16h-6z" fill="#7A4B2A"/></svg>'
 ART = {1: '<svg viewBox="0 0 240 84" aria-hidden="true"><path d="M20 30h50v54H20z" fill="#1446A0"/><path d="M14 30L45 10l31 20z" fill="#0D3176"/><path d="M95 30h50v54H95z" fill="#B71C2E"/><path d="M89 30l31-20 31 20z" fill="#8E1423"/><path d="M170 30h50v54h-50z" fill="#2C7FB8"/><path d="M164 30l31-20 31 20z" fill="#1D5F8C"/><path d="M37 54h16v30H37zM112 54h16v30h-16zM187 54h16v30h-16z" fill="#FFE9A8"/></svg>',
        2: '<svg viewBox="0 0 240 84" aria-hidden="true"><path d="M0 76h240v8H0z" fill="#6D829D"/><path d="M24 26h70v46H24z" fill="#1446A0"/><path d="M94 38h26l18 18v16H94z" fill="#1446A0"/><path d="M100 43h16l12 13h-28z" fill="#DDEBFA"/><circle cx="48" cy="73" r="10" fill="#10233F"/><circle cx="114" cy="73" r="10" fill="#10233F"/><circle cx="196" cy="34" r="24" fill="#B71C2E"/><path d="M193 20h6v18h-6zM193 42h6v6h-6z" fill="#fff"/></svg>',
-       3: '<svg viewBox="0 0 240 84" aria-hidden="true"><path d="M30 44h22v40H30zM66 30h22v54H66zM102 14h22v70h-22z" fill="#1446A0"/><g fill="#F4C64E" stroke="#B08512" stroke-width="2"><ellipse cx="182" cy="74" rx="30" ry="9"/><ellipse cx="182" cy="61" rx="30" ry="9"/><ellipse cx="182" cy="48" rx="30" ry="9"/></g><path d="M182 36q-2-20 16-24 0 20-16 24z" fill="#3D8B4A"/></svg>'}
+       3: '<svg viewBox="0 0 240 84" aria-hidden="true"><path d="M30 44h22v40H30zM66 30h22v54H66zM102 14h22v70h-22z" fill="#1446A0"/><g fill="#F4C64E" stroke="#B08512" stroke-width="2"><ellipse cx="182" cy="74" rx="30" ry="9"/><ellipse cx="182" cy="61" rx="30" ry="9"/><ellipse cx="182" cy="48" rx="30" ry="9"/></g><path d="M182 36q-2-20 16-24 0 20-16 24z" fill="#3D8B4A"/></svg>',
+       4: '<svg viewBox="0 0 240 84" aria-hidden="true"><circle cx="48" cy="28" r="16" fill="#F4C64E"/><path d="M20 84q30-34 62 0z" fill="#3D8B4A"/><path d="M96 12h52v72H96z" fill="#fff" stroke="#10233F" stroke-width="3"/><path d="M106 26h32v5h-32zM106 40h32v5h-32zM106 54h20v5h-20z" fill="#1446A0"/><path d="M128 64l7 7 13-15" fill="none" stroke="#1C6B45" stroke-width="5"/><path d="M170 34a13 13 0 0123-9 11 11 0 0118 9 9 9 0 01-3 17h-34a9 9 0 01-4-17z" fill="#5F93C9"/><path d="M178 58l-5 14M192 58l-5 14M206 58l-5 14" stroke="#1446A0" stroke-width="4"/></svg>'}
 
 
 def index(lang):
     u = UI[lang]
     m, body = head(SRC / f"content/{lang}/home.md")
-    cards = "".join(f'<div class="box ch"><div class="art">{ART[n]}</div><h3>{n}. {META[n, lang][0]["title"]}</h3><p>{META[n, lang][0]["lead"]}</p><div class="row"><a class="btn" href="chapter-{n}.html">{u["read"]}</a><a class="btn alt" href="slides-{n}.html">{u["slides"]}</a><a class="btn alt" href="game-{n}.html">{u["game"]}: {pick(GAMES[n, lang][0]["title"], lang)}</a></div></div>' for n in (1, 2, 3))
-    b = blocks(body, lang, lambda k, a: f'<div class="cols">{cards}</div>')
+    cards = "".join(f'<div class="box ch"><div class="art">{ART[n]}</div><h3>{META[n, lang][0]["title"]}</h3><p>{META[n, lang][0]["lead"]}</p><div class="row"><a class="btn" href="{SLUG[n]}.html">{u["read"]}</a><a class="btn alt" href="{SLUG[n]}-slides.html">{u["slides"]}</a><a class="btn alt" href="{SLUG[n]}-game.html">{u["game"]}: {pick(GAMES[n, lang][0]["title"], lang)}</a></div></div>' for n in SLUG)
+    b = blocks(body, lang, lambda k, a: f'<div class="cols topics">{cards}</div>')
     page(lang, "index.html", f'{u["brand"]}: {m["title"]}', m["lead"], f'<div class="hero"><div><h1>{m["title"]}</h1><p class="lead">{m["lead"]}</p>{picker(lang)}</div>{SKY}</div><div class="prose">{b}</div>')
 
 
@@ -370,7 +376,7 @@ def main():
         (OUT / f"assets/{f}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260"><text x="210" y="140" text-anchor="middle" transform="rotate(-24 210 130)" font-family="sans-serif" font-weight="700" font-size="30" fill="{c}" fill-opacity="{o}">{COPY}</text></svg>\n', encoding="utf-8")
     for l in LANGS:
         index(l), glossary(l), simple(l, "teachers"), simple(l, "about")
-        for n in (1, 2, 3):
+        for n in SLUG:
             chapter(n, l), slides(n, l), game(n, l)
     chooser()
     print("docs/ hazır:", sum(1 for p in OUT.rglob("*.html")), "sayfa / pages")

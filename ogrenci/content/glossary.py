@@ -1,4 +1,4 @@
-# (Türkçe, English, açıklama, definition, dayanak, bölüm / chapter)
+# (Türkçe, English, açıklama, definition, dayanak, konu / topic)
 TERMS = [
  ("Belediye", "Municipality", "Belde sakinlerinin ortak yerel ihtiyaçları için kurulan, karar organını seçmenin seçtiği kamu tüzel kişisi.", "A public legal person that meets the shared local needs of residents and whose decision body is elected.", "5393 m.3", 1),
  ("Belde", "Town with a municipality", "Belediyesi bulunan yerleşim yeri.", "A settlement that has a municipality.", "5393 m.3", 1),
@@ -27,7 +27,6 @@ TERMS = [
  ("Paydaş", "Stakeholder", "Bir karardan etkilenen ya da kararı etkileyebilen kişi veya kurum.", "A person or institution that a decision affects or that can affect it.", "", 2),
  ("Azaltım", "Mitigation", "Sera gazı salımını düşüren iş. Örnek: binalarda LED aydınlatma.", "Work that lowers greenhouse gas emissions. Example: LED lighting in buildings.", "", 2),
  ("Uyum", "Adaptation", "Yaşanan ve beklenen iklim etkilerine hazırlanma. Örnek: gölgelik.", "Preparing for present and expected climate effects. Example: shade.", "", 2),
- ("Yerel iklim eylem planı", "Local climate action plan", "İl için hazırlanan azaltım ve uyum planı.", "The mitigation and adaptation plan prepared for a province.", "7552 m.7", 2),
  ("Öz gelir", "Own-source revenue", "Belediyenin kendi vergi, harç, ücret ve mülkünden elde ettiği gelir.", "Income a municipality earns from its own taxes, fees, charges and property.", "5393 m.59", 3),
  ("Genel bütçe vergi payı", "Share of central taxes", "Merkezin topladığı vergiden formülle belediyelere dağıtılan bölüm.", "The part of central taxes distributed to municipalities by formula.", "5779 m.2", 3),
  ("Vergi", "Tax", "Kanunla konan ve karşılığında doğrudan bir hizmet beklenmeyen ödeme.", "A payment introduced by law with no direct service in return.", "Anayasa m.73", 3),
@@ -39,4 +38,20 @@ TERMS = [
  ("Yeşil tahvil", "Green bond", "Geliri çevre projelerine ayrılan borç kâğıdı. Faiziyle geri ödenir.", "A debt paper whose proceeds go to environmental projects. It is repaid with interest.", "", 3),
  ("Enerji performans sözleşmesi", "Energy performance contract", "Yatırımın bedelinin sağlanan enerji tasarrufundan ödendiği sözleşme.", "A contract in which the investment is paid from the energy saved.", "", 3),
  ("İLBANK", "İLBANK", "Yerel yönetimlere kredi ve teknik destek veren kamu bankası.", "The public bank that gives local governments loans and technical support.", "", 3),
+ ("Yerel iklim eylem planı", "Local climate action plan", "Bir ilin iklim riskini, sera gazı hedefini ve eylemlerini içeren, beş yılda bir yenilenen plan. Kısa adı YİDEP.", "A plan with the climate risk, emission target and actions of a province, renewed every five years. Its Turkish short name is YİDEP.", "7552 m.7", 4),
+ ("Bütüncül kamu yönetimi", "Whole-of-government", "Kurumların ortak bir sonuç için birlikte planlaması ve çalışması.", "Institutions planning and working together for one shared result.", "", 4),
+ ("İl İklim Değişikliği Koordinasyon Kurulu", "Provincial Climate Change Coordination Board", "Valinin başkanlık ettiği, ilin iklim planını karara bağlayan kurul.", "The board chaired by the governor that decides on the climate plan of a province.", "7552 m.7", 4),
+ ("İklim tehlikesi", "Climate hazard", "Zarar verebilecek iklim olayı. Örnek: sıcak hava dalgası, kuraklık.", "A climate event that can cause harm. Example: heatwave, drought.", "", 4),
+ ("Maruziyet", "Exposure", "Tehlikenin yolundaki insan, yapı ve doğal alanlar.", "The people, buildings and natural areas in the way of a hazard.", "", 4),
+ ("Duyarlılık", "Sensitivity", "Aynı tehlikeden ne kadar çok zarar görüldüğü.", "How much harm the same hazard causes.", "", 4),
+ ("Uyum kapasitesi", "Adaptive capacity", "Bir yerin tehlikeyle başa çıkma gücü. Örnek: gölge, sağlık hizmeti, bütçe.", "The ability of a place to cope with a hazard. Example: shade, health care, budget.", "", 4),
+ ("Etkilenebilirlik", "Vulnerability", "Duyarlılık yüksek, uyum kapasitesi düşük olduğunda artan zarar görme eğilimi.", "The tendency to be harmed. It rises with high sensitivity and low adaptive capacity.", "", 4),
+ ("Sera gazı envanteri", "Greenhouse gas inventory", "Bir yerin bir yıldaki sera gazı salımının kaynak kaynak hesabı.", "An account of the greenhouse gases of a place in one year, source by source.", "", 4),
+ ("Karbondioksit eşdeğeri", "Carbon dioxide equivalent", "Farklı sera gazlarını tek birimde toplamak için kullanılan ölçü. Kısaltması CO₂e.", "A unit that adds up different greenhouse gases. Short form: CO₂e.", "", 4),
+ ("Referans senaryo", "Baseline scenario", "Yeni önlem alınmazsa salımın gelecekte ne olacağına dair tahmin.", "An estimate of future emissions if no new measures are taken.", "", 4),
+ ("Net sıfır", "Net zero", "Kalan salımın yutaklarla dengelendiği durum. Türkiye’nin hedef yılı 2053’tür.", "The state in which remaining emissions are balanced by sinks. Türkiye’s target year is 2053.", "", 4),
+ ("Ulusal Katkı Beyanı", "Nationally determined contribution", "Bir ülkenin Paris Anlaşması altında verdiği iklim sözü. Kısaltması NDC.", "The climate promise a country makes under the Paris Agreement. Short form: NDC.", "", 4),
+ ("Yanlış uyum", "Maladaptation", "Bugün çözüm gibi görünen ama ileride riski artıran iş.", "Work that looks like a solution today but raises the risk later.", "", 4),
+ ("Eylem kartı", "Action card", "Bir eylemin nedenini, sorumlusunu, dönemini, parasını ve göstergesini yazan form.", "A form with the reason, lead, period, money and indicator of an action.", "", 4),
+ ("İzleme göstergesi", "Monitoring indicator", "Bir eylemin yapılıp yapılmadığını ve işe yarayıp yaramadığını gösteren ölçü.", "A measure that shows whether an action was done and whether it works.", "", 4),
 ]

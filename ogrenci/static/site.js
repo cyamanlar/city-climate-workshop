@@ -41,7 +41,7 @@ if (qd) {
     if (s.done) {
       const h = document.createElement('div'); h.tabIndex = -1; h.className = 'res';
       let x = `<p class="score">${count(t)}/${Q.length} ${T('doğru', 'correct')}</p>`;
-      if (t == 'pre') x += show ? '' : `<p>${T('Bu bir not değil. Doğru yanıtları son testi bitirince burada görürsün. Şimdi bölümü oku.', 'This is not a grade. You will see the correct answers here after the final test. Now read the chapter.')}</p>`;
+      if (t == 'pre') x += show ? '' : `<p>${T('Bu bir not değil. Doğru yanıtları son testi bitirince burada görürsün. Şimdi konuyu oku.', 'This is not a grade. You will see the correct answers here after the final test. Now read the topic.')}</p>`;
       else {
         x += `<p>${count(t) >= 6 ? T('Hedefe ulaştın. Hedef 8 soruda 6 doğru.', 'You reached the goal of 6 out of 8.') : T('Hedef 8 soruda 6 doğru. Aşağıdaki nedenleri oku, ilgili bölüme dön ve yeniden dene.', 'The goal is 6 out of 8. Read the reasons below, go back to the section and try again.')}</p>`;
         x += `<p>${tries()}</p>`;
@@ -64,7 +64,7 @@ if (qd) {
     });
     const row = document.createElement('div'); row.className = 'row'; const b = document.createElement('button'); b.className = 'btn';
     if (!s.done) { b.textContent = T('Bitir ve sonucu gör', 'Finish and see the result'); row.append(b) }
-    else { b.type = 'button'; b.className = 'btn alt'; b.textContent = T('Yeniden dene', 'Try again'); b.onclick = () => { delete S[t]; store.set(key, S); draw(t); box.querySelector('input').focus() }; row.append(b); if (t == 'post') row.append(copyButton(() => `${T("Kent ve İklim Atölyesi", "City and Climate Workshop")}, ${T('Bölüm', 'Chapter')} ${D.ch}. ` + (S.pre?.done ? `${T('Ön test', 'Pre-test')}: ${count('pre')}/${D.pre.length}. ` : '') + `${T('Son test', 'Final test')}: ${count('post')}/${Q.length}. ${tries()}`)) }
+    else { b.type = 'button'; b.className = 'btn alt'; b.textContent = T('Yeniden dene', 'Try again'); b.onclick = () => { delete S[t]; store.set(key, S); draw(t); box.querySelector('input').focus() }; row.append(b); if (t == 'post') row.append(copyButton(() => `${T("Kent ve İklim Atölyesi", "City and Climate Workshop")}, ${D.title}. ` + (S.pre?.done ? `${T('Ön test', 'Pre-test')}: ${count('pre')}/${D.pre.length}. ` : '') + `${T('Son test', 'Final test')}: ${count('post')}/${Q.length}. ${tries()}`)) }
     form.append(row);
     form.onsubmit = e => { e.preventDefault(); s.done = 1; if (t == 'post') { S.n = (S.n || 0) + 1; S.first ??= count('post') } store.set(key, S); draw(t); if (t == 'post' && S.pre?.done) draw('pre'); const r = box.querySelector('.res'); r.focus({ preventScroll: true }); box.scrollIntoView({ block: 'start' }) };
     box.append(form);

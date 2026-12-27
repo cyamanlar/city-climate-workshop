@@ -14,13 +14,14 @@ An open course that explains local government and climate work in Türkiye from 
 
 A bilingual site for high school and university students. The links below open the live site. To use it offline, download the repository and open `docs/index.html` in a browser.
 
-| Chapter | Read | Slides | Game |
+| Topic | What students learn | Lesson | Game |
 | --- | --- | --- | --- |
-| 1. What is a city, who is the municipality? | [EN](https://cyamanlar.github.io/city-climate-workshop/en/chapter-1.html) | [EN](https://cyamanlar.github.io/city-climate-workshop/en/slides-1.html) | [Whose Door?](https://cyamanlar.github.io/city-climate-workshop/en/game-1.html) |
-| 2. What does a municipality do, and who decides? | [EN](https://cyamanlar.github.io/city-climate-workshop/en/chapter-2.html) | [EN](https://cyamanlar.github.io/city-climate-workshop/en/slides-2.html) | [Call Centre 153](https://cyamanlar.github.io/city-climate-workshop/en/game-2.html) |
-| 3. Where does a municipality's money come from? | [EN](https://cyamanlar.github.io/city-climate-workshop/en/chapter-3.html) | [EN](https://cyamanlar.github.io/city-climate-workshop/en/slides-3.html) | [Budget Master](https://cyamanlar.github.io/city-climate-workshop/en/game-3.html) |
+| **City and municipality: who is responsible for what?** | Institutions, central and local administration | [Read](https://cyamanlar.github.io/city-climate-workshop/en/city-and-municipality.html), [slides](https://cyamanlar.github.io/city-climate-workshop/en/city-and-municipality-slides.html) | [Whose Door?](https://cyamanlar.github.io/city-climate-workshop/en/city-and-municipality-game.html) |
+| **Municipal services and decision-making** | Council, mayor, decision path, stakeholders | [Read](https://cyamanlar.github.io/city-climate-workshop/en/services-and-decisions.html), [slides](https://cyamanlar.github.io/city-climate-workshop/en/services-and-decisions-slides.html) | [Call Centre 153](https://cyamanlar.github.io/city-climate-workshop/en/services-and-decisions-game.html) |
+| **Municipal budget and climate finance** | Taxes, shares, loans, grants, debt limit | [Read](https://cyamanlar.github.io/city-climate-workshop/en/budget-and-finance.html), [slides](https://cyamanlar.github.io/city-climate-workshop/en/budget-and-finance-slides.html) | [Budget Master](https://cyamanlar.github.io/city-climate-workshop/en/budget-and-finance-game.html) |
+| **Local climate action plan: from risk to action** | National climate documents, risk, targets, institutions working together | [Read](https://cyamanlar.github.io/city-climate-workshop/en/climate-plan.html), [slides](https://cyamanlar.github.io/city-climate-workshop/en/climate-plan-slides.html) | [Climate Plan Desk](https://cyamanlar.github.io/city-climate-workshop/en/climate-plan-game.html) |
 
-Every page has a TR and EN button and a high school or university level. Each chapter has a 5-question pre-test and an 8-question final test. There is also a [glossary](https://cyamanlar.github.io/city-climate-workshop/en/glossary.html) and a [teachers' guide](https://cyamanlar.github.io/city-climate-workshop/en/teachers.html).
+Every page has a TR and EN button and a high school or university level. Each topic has a 5-question pre-test and an 8-question final test. There is also a [glossary](https://cyamanlar.github.io/city-climate-workshop/en/glossary.html) and a [teachers' guide](https://cyamanlar.github.io/city-climate-workshop/en/teachers.html).
 
 **Publish your own copy:** Settings > Pages > Deploy from a branch > `main` and `/docs`. On a free GitHub account, Pages works only for public repositories.
 
@@ -28,7 +29,7 @@ Every page has a TR and EN button and a high school or university level. Each ch
 
 **Privacy:** no names, no cookies, no tracking. Test answers stay in the student's browser.
 
-**Limits:** only the main laws were compared with the official text on 26 December 2026. No lawyer has read the course. Not yet tested with students. We suggest an expert reads it before classroom use. English texts are teaching summaries, not official translations of the laws.
+**Limits:** only the main laws were compared with the official text on 26 December 2026, and the climate plan regulation on 27 December 2026. No lawyer has read the course. Not yet tested with students. We suggest an expert reads it before classroom use. English texts are teaching summaries, not official translations of the laws.
 
 ---
 
@@ -42,13 +43,14 @@ Belediyeciliği ve iklim çalışmalarını sıfırdan anlatan açık ders. Tür
 
 Lise ve üniversite öğrencileri için hazırlanmış site. Aşağıdaki bağlantılar çalışan siteyi açar. İnternetsiz kullanmak için depoyu indir ve `docs/index.html` dosyasını tarayıcıda aç.
 
-| Bölüm | Oku | Sunum | Oyun |
+| Konu | Öğrenci ne öğrenir? | Ders | Oyun |
 | --- | --- | --- | --- |
-| 1. Kent nedir, belediye kimdir? | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/chapter-1.html) | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/slides-1.html) | [Kimin Kapısı?](https://cyamanlar.github.io/city-climate-workshop/tr/game-1.html) |
-| 2. Belediye ne yapar, kim karar verir? | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/chapter-2.html) | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/slides-2.html) | [Çağrı Merkezi 153](https://cyamanlar.github.io/city-climate-workshop/tr/game-2.html) |
-| 3. Belediyenin parası nereden gelir? | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/chapter-3.html) | [TR](https://cyamanlar.github.io/city-climate-workshop/tr/slides-3.html) | [Bütçe Ustası](https://cyamanlar.github.io/city-climate-workshop/tr/game-3.html) |
+| **Kent ve belediye: kim neyden sorumlu?** | Kurumlar, merkezi ve yerel yönetim | [Oku](https://cyamanlar.github.io/city-climate-workshop/tr/city-and-municipality.html), [sunum](https://cyamanlar.github.io/city-climate-workshop/tr/city-and-municipality-slides.html) | [Kimin Kapısı?](https://cyamanlar.github.io/city-climate-workshop/tr/city-and-municipality-game.html) |
+| **Belediyenin görevleri ve karar süreci** | Meclis, başkan, karar yolu, paydaşlar | [Oku](https://cyamanlar.github.io/city-climate-workshop/tr/services-and-decisions.html), [sunum](https://cyamanlar.github.io/city-climate-workshop/tr/services-and-decisions-slides.html) | [Çağrı Merkezi 153](https://cyamanlar.github.io/city-climate-workshop/tr/services-and-decisions-game.html) |
+| **Belediye bütçesi ve iklim finansmanı** | Vergi, pay, kredi, hibe, borç sınırı | [Oku](https://cyamanlar.github.io/city-climate-workshop/tr/budget-and-finance.html), [sunum](https://cyamanlar.github.io/city-climate-workshop/tr/budget-and-finance-slides.html) | [Bütçe Ustası](https://cyamanlar.github.io/city-climate-workshop/tr/budget-and-finance-game.html) |
+| **Yerel iklim eylem planı: riskten eyleme** | Ulusal iklim belgeleri, risk, hedef, kurumların birlikte çalışması | [Oku](https://cyamanlar.github.io/city-climate-workshop/tr/climate-plan.html), [sunum](https://cyamanlar.github.io/city-climate-workshop/tr/climate-plan-slides.html) | [İklim Planı Masası](https://cyamanlar.github.io/city-climate-workshop/tr/climate-plan-game.html) |
 
-Her sayfanın üstünde TR ve EN düğmesi vardır. Lise ya da üniversite düzeyi seçilebilir. Her bölümde 5 soruluk ön test ve 8 soruluk son test bulunur. Ayrıca [sözlük](https://cyamanlar.github.io/city-climate-workshop/tr/glossary.html) ve [öğretmen kılavuzu](https://cyamanlar.github.io/city-climate-workshop/tr/teachers.html) vardır.
+Her sayfanın üstünde TR ve EN düğmesi vardır. Lise ya da üniversite düzeyi seçilebilir. Her konuda 5 soruluk ön test ve 8 soruluk son test bulunur. Ayrıca [sözlük](https://cyamanlar.github.io/city-climate-workshop/tr/glossary.html) ve [öğretmen kılavuzu](https://cyamanlar.github.io/city-climate-workshop/tr/teachers.html) vardır.
 
 ### Kendi kopyanı yayına alma
 
@@ -70,9 +72,9 @@ python ogrenci/build.py
 
 | Klasör | İçinde ne var? |
 | --- | --- |
-| `ogrenci/content/` | Bölüm metinleri, sözlük, öğretmen kılavuzu (tr ve en) |
+| `ogrenci/content/` | Konu metinleri, sözlük, öğretmen kılavuzu (tr ve en) |
 | `ogrenci/slides/` | Türkçe slaytlar ve İngilizce çevirileri |
-| `ogrenci/games/` | Üç oyun. İki dil aynı dosyada: `⟦Türkçe¦English⟧` |
+| `ogrenci/games/` | Dört oyun. İki dil aynı dosyada: `⟦Türkçe¦English⟧` |
 | `ogrenci/quiz/` | Ön test ve son test soruları |
 | `ogrenci/static/` | Stil, betik ve yazı tipleri |
 
@@ -98,4 +100,4 @@ Bu depodaki özgün metin, soru, slayt, görsel ve oyunların telif hakkı sahib
 
 Texts and pictures / metin ve görseller: [CC BY 4.0](LICENSE-CONTENT.md). Code / kod: [MIT](LICENSE). Overpass font / yazı tipi: [SIL OFL](ogrenci/static/fonts/OFL.txt).
 
-Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.1.5. https://cyamanlar.github.io/city-climate-workshop/
+Suggested citation / önerilen atıf: cyamanlar (2026). City and Climate Workshop / Kent ve İklim Atölyesi, 1.2.0. https://cyamanlar.github.io/city-climate-workshop/

@@ -168,3 +168,4 @@ footer button{font:inherit;color:var(--link);background:none;border:0;padding:8p
 @media(max-width:760px){.slide .wm,.slide .cover .wm{position:static;font-size:14px;color:#4A5B74;text-align:left;margin-top:8px}.slide .cover .wm{order:10;color:#10233F;padding:8px 18px}}
 @media print{.top,footer p:not(.cr),.sbar,.pn,.pick,.skip,.btn{display:none!important}.one .slidebox{display:block!important;break-inside:avoid}.slide{break-inside:avoid}body{background:#fff;color:#000}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.topics{grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr))}

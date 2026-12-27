@@ -7,22 +7,32 @@ Lise 9-12 ve üniversite 1-2. sınıf için tasarlandı. Metin, sunum, oyun ve t
 
 ## Kazanım, etkinlik ve ölçme eşleşmesi
 
-| Bölüm ve kazanım | Bloom düzeyi | Öğrenme etkinliği | Ölçme |
+| Konu ve kazanım | Bloom düzeyi | Öğrenme etkinliği | Ölçme |
 | --- | --- | --- | --- |
-| 1.1 Kent, belde ve belediyeyi ayırır | Anlama | Üç kelimeyi ayır, sunum | Ön test 1, son test 1 ve 2 |
-| 1.2 Talebi doğru kuruma yönlendirir | Uygulama | Oyun: Kimin Kapısı? | Ön test 3, son test 3 ve 4, oyun sonucu |
-| 1.3 Merkezden ve yerinden yönetimi karşılaştırır | Analiz | Karşılaştırma tablosu | Ön test 2, son test 5 ve 6 |
-| 1.4 Vesayetin sınırını değerlendirir | Değerlendirme | Olay sorusu | Son test 7 ve 8, yazılı görev |
-| 2.1 Üç organın görevini ayırır | Anlama | Sınıf meclisi | Son test 1 ve 2 |
-| 2.2 Büyükşehir ve ilçe işini ayırır | Uygulama | Oyun: Çağrı Merkezi 153, birinci tur | Ön test 2 ve 3, son test 4, 5 ve 6 |
-| 2.3 Karar yolunu adım ve süreyle çizer | Uygulama | Karar yolu çizimi, oyunun ikinci turu | Son test 3 ve 7, çizim |
-| 2.4 Paydaşları üç ölçütle değerlendirir | Değerlendirme | Paydaş tablosu | Son test 8, puanlama anahtarı |
-| 3.1 Vergi, harç, pay ve ücreti ayırır | Anlama | Metin ve sunum | Son test 1 |
-| 3.2 Gelir grafiğini yorumlar | Analiz | Grafik okuma | Ön test 2, son test 6 ve 8, sınıf tartışması |
-| 3.3 Borç sınırını hesaplar | Uygulama | Örnek hesap | Ön test 5, son test 2 ve 3 |
-| 3.4 Üç kaynaklı plan kurar ve savunur | Yaratma | Oyun: Bütçe Ustası, Mahalle bütçesi | Son test 4, 5 ve 7, oyundaki gerekçeler, puanlama anahtarı |
+| **Kent ve belediye** | | | |
+| 1. Kent, belde ve belediyeyi ayırır | Anlama | Üç kelimeyi ayır, sunum | Ön test 1, son test 1 ve 2 |
+| 2. Talebi doğru kuruma yönlendirir | Uygulama | Oyun: Kimin Kapısı? | Ön test 3, son test 3 ve 4, oyun sonucu |
+| 3. Merkezden ve yerinden yönetimi karşılaştırır | Analiz | Karşılaştırma tablosu | Ön test 2, son test 5 ve 6 |
+| 4. Vesayetin sınırını değerlendirir | Değerlendirme | Olay sorusu | Son test 7 ve 8, yazılı görev |
+| **Görev ve karar** | | | |
+| 1. Üç organın görevini ayırır | Anlama | Sınıf meclisi | Son test 1 ve 2 |
+| 2. Büyükşehir ve ilçe işini ayırır | Uygulama | Oyun: Çağrı Merkezi 153, birinci tur | Ön test 2 ve 3, son test 4, 5 ve 6 |
+| 3. Karar yolunu adım ve süreyle çizer | Uygulama | Karar yolu çizimi, oyunun ikinci turu | Son test 3 ve 7, çizim |
+| 4. Paydaşları üç ölçütle değerlendirir | Değerlendirme | Paydaş tablosu | Son test 8, puanlama anahtarı |
+| **Bütçe ve finansman** | | | |
+| 1. Vergi, harç, pay ve ücreti ayırır | Anlama | Metin ve sunum | Son test 1 |
+| 2. Gelir grafiğini yorumlar | Analiz | Grafik okuma | Ön test 2, son test 6 ve 8, sınıf tartışması |
+| 3. Borç sınırını hesaplar | Uygulama | Örnek hesap | Ön test 5, son test 2 ve 3 |
+| 4. Üç kaynaklı plan kurar ve savunur | Yaratma | Oyun: Bütçe Ustası, Mahalle bütçesi | Son test 4, 5 ve 7, oyundaki gerekçeler, puanlama anahtarı |
+| **İklim planı** | | | |
+| 1. Azaltımı uyumdan ayırır, işi ulusal belgeye bağlar | Analiz | Belge tablosu, oyunun hedef adımı | Ön test 1, son test 1 ve 2 |
+| 2. İlçelerin iklim riskini karşılaştırır | Analiz | Akçadere tablosu, oyunun risk adımı | Ön test 2, son test 3 ve 4 |
+| 3. Azaltım hedefini sınar ve hesaplar | Uygulama | “Neye göre?” grafiği | Ön test 3, son test 5 ve 6 |
+| 4. Kurumların ortak eylem kartını hazırlar | Yaratma | Oyun: İklim Planı Masası, sınıf iklim kurulu | Ön test 4 ve 5, son test 7 ve 8, puanlama anahtarı |
 
 Son testteki her soru bir kazanıma bağlıdır ve oyundaki olayları tekrar etmez. Çoktan seçmeli sorular ilk üç düzeyi ölçer. Değerlendirme ve yaratma için yazılı ya da sözlü görevi mutlaka kullan.
+
+Konular sırayla okunabilir ama her biri tek başına da işlenir. Yalnızca iklim planını işleyeceksen önce **Kent ve belediye** konusundaki “Devletin iki kolu” kısmını okut.
 
 ## Ders planı, lise (iki ders, her biri 80 dakika)
 
@@ -31,7 +41,7 @@ Son testteki her soru bir kazanıma bağlıdır ve oyundaki olayları tekrar etm
 | Süre | Ne yapılır? | Öğretmen ne yapar? |
 | --- | --- | --- |
 | 0-10 | Ön test, tek başına | Yanıtları söylemez, tahmin ister |
-| 10-40 | Bölüm ya da sunum birlikte okunur | Her şemada durup “Bu senin mahallende kim?” diye sorar |
+| 10-40 | Konu metni ya da sunum birlikte okunur | Her şemada durup “Bu senin mahallende kim?” diye sorar |
 | 40-70 | Oyun, ikişer kişi | Yanlış kararın nedenini yüksek sesle okutur |
 | 70-80 | Çıkış kartı: bir cümle öğrendim, bir sorum var | Sonraki derse iki soru seçer |
 
@@ -40,7 +50,7 @@ Son testteki her soru bir kazanıma bağlıdır ve oyundaki olayları tekrar etm
 | Süre | Ne yapılır? | Öğretmen ne yapar? |
 | --- | --- | --- |
 | 0-5 | Çıkış kartından iki soru | Yanıtı önce sınıftan alır |
-| 5-55 | Bölüm sonundaki grup görevi (50 dakika) | Rol dağıtır, 20. ve 40. dakikada süreyi söyler |
+| 5-55 | Konunun sonundaki grup görevi (50 dakika) | Rol dağıtır, 20. ve 40. dakikada süreyi söyler |
 | 55-67 | Son test, tek başına | Sonuç özetini kopyalatır, özet deneme sayısını da gösterir |
 | 67-80 | Yanlış yapılan soruların nedenleri birlikte okunur | En çok yanlış yapılan iki kazanıma döner |
 
@@ -76,6 +86,8 @@ Yeterli için her ölçütte en az 3 öner. Ağırlıkları kendi dersine göre 
 - Çağrı Merkezi 153’te sakin mod süresizdir. Okuma güçlüğü, dikkat güçlüğü ya da klavye kullanımı için bunu seç.
 - Bütçe Ustası her projede “Neden bu para?” diye sorar. Bitişteki uymayan eşleşmeleri sınıfta tartış. İlk oyunda gerekçeleri yüksek sesle söylet.
 - Bütçe Ustası’nda yasadışı vergi seçeneği bilerek duruyor. Seçen öğrenciyle Anayasa m.73’ü aç.
+- İklim Planı Masası’nda bir plan hiçbir zaman tam koruma sağlamaz. Sınıfta iki grubun sepetini karşılaştır ve “Kimi korumasız bıraktınız?” diye sor.
+- Aynı oyunda bir öğrenciye vali, birine su işleri, birine sağlık müdürlüğü rolü ver. Her kararı ilgili rol savunsun.
 - İnternet yoksa depoyu indirip `docs/index.html` dosyasını aç. Her şey bilgisayarda çalışır.
 
 ## Erişilebilirlik
